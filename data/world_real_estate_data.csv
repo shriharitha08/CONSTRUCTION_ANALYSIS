@@ -1,0 +1,1001 @@
+id,location,country,property_type,bedrooms,bathrooms,area_sqft,price_usd,year_built,status,rating,garage_spaces,floor_number,furnishing,view_type
+1,Buenos Aires,Argentina,House,1,1,2356,662000,1989,Available,4.4,2,5,Semi-Furnished,Mountain View
+2,Miami,USA,Apartment,1,1,2255,2725000,2007,Sold,4.3,2,34,Unfurnished,Garden View
+3,Rotterdam,Netherlands,Studio,1,1,6069,1558000,2002,Available,4.9,1,6,Furnished,Mountain View
+4,Birmingham,UK,Penthouse,3,3,2516,3295000,1977,Sold,4.9,1,5,Semi-Furnished,Sea View
+5,Mexico City,Mexico,Penthouse,5,2,6121,244000,1979,Available,3.2,0,14,Furnished,Mountain View
+6,Perth,Australia,Duplex,6,3,1682,1625000,1998,Sold,4.3,2,4,Semi-Furnished,Garden View
+7,Oslo,Norway,Condo,2,2,3458,4453000,1992,Sold,3.9,2,20,Furnished,Garden View
+8,Miami,USA,Penthouse,4,3,892,4113000,1988,Sold,4.3,0,31,Unfurnished,Mountain View
+9,Toulouse,France,Studio,2,1,6452,2444000,2010,Sold,3.6,2,25,Unfurnished,Garden View
+10,Marseille,France,Duplex,1,1,1248,2838000,1984,Sold,3.6,0,24,Unfurnished,No View
+11,Madrid,Spain,Studio,5,1,5922,551000,2021,Under Contract,4.4,2,21,Furnished,Sea View
+12,Johannesburg,South Africa,Villa,4,1,6265,1215000,2021,Sold,2.9,0,40,Unfurnished,No View
+13,Bangkok,Thailand,Condo,2,2,6596,2446000,1985,Sold,3.8,0,38,Unfurnished,Mountain View
+14,Chicago,USA,House,3,2,2311,1114000,1978,Sold,2.7,2,31,Furnished,No View
+15,Lyon,France,Villa,6,4,4853,1222000,1985,Under Contract,3.6,0,34,Semi-Furnished,Garden View
+16,Helsinki,Finland,Studio,4,3,3938,2054000,2008,Available,2.7,0,37,Semi-Furnished,Garden View
+17,Lagos,Nigeria,Condo,1,1,6148,303000,2015,Available,2.6,1,4,Semi-Furnished,Garden View
+18,Perth,Australia,Duplex,2,1,6275,2610000,2011,Available,3.7,1,12,Furnished,City View
+19,Riyadh,Saudi Arabia,Townhouse,3,2,3717,3893000,2004,Available,4.1,2,6,Furnished,Mountain View
+20,Dublin,Ireland,Penthouse,1,1,1919,2432000,1987,Available,3.0,1,15,Furnished,Mountain View
+21,Lisbon,Portugal,House,1,1,1114,3825000,2023,Available,3.7,0,25,Furnished,Garden View
+22,Shenzhen,China,Apartment,4,3,6773,1312000,2004,Sold,4.3,2,31,Furnished,Garden View
+23,Vancouver,Canada,Condo,1,1,6477,295000,1995,Sold,3.8,2,10,Furnished,No View
+24,London,UK,Villa,1,1,5881,1841000,1990,Rented,3.9,2,38,Furnished,No View
+25,London,UK,Townhouse,6,5,4980,1451000,2008,Available,4.2,1,15,Unfurnished,Mountain View
+26,Lyon,France,Studio,4,3,6509,82000,1979,Sold,3.9,0,4,Semi-Furnished,Garden View
+27,Zurich,Switzerland,Studio,2,2,913,1688000,1990,Available,4.6,2,19,Semi-Furnished,No View
+28,Los Angeles,USA,Studio,6,1,1450,555000,1991,Available,3.9,1,18,Semi-Furnished,Garden View
+29,Helsinki,Finland,Penthouse,2,2,4490,1160000,2006,Rented,2.6,2,27,Unfurnished,City View
+30,New York,USA,Penthouse,2,2,1673,2011000,2022,Sold,3.9,0,4,Semi-Furnished,Garden View
+31,Copenhagen,Denmark,Apartment,3,3,4876,1957000,1984,Available,3.4,0,22,Furnished,Garden View
+32,Doha,Qatar,House,3,3,3679,3383000,2014,Rented,3.1,0,11,Unfurnished,City View
+33,Hamburg,Germany,Penthouse,4,2,2535,3552000,1985,Available,4.7,1,14,Furnished,Mountain View
+34,Hyderabad,India,Studio,2,1,543,901000,2017,Available,4.7,1,22,Semi-Furnished,No View
+35,Busan,South Korea,Penthouse,1,1,2489,2629000,1986,Rented,2.6,2,27,Unfurnished,Sea View
+36,Johannesburg,South Africa,House,4,2,2436,3201000,1977,Available,4.8,2,12,Unfurnished,Mountain View
+37,Boston,USA,Penthouse,5,3,5784,3250000,1982,Available,3.3,1,20,Unfurnished,Sea View
+38,Lisbon,Portugal,Villa,2,2,5797,3061000,1999,Rented,4.0,1,25,Semi-Furnished,City View
+39,Montreal,Canada,Studio,2,2,6786,2746000,2012,Available,3.6,2,13,Semi-Furnished,Mountain View
+40,Auckland,New Zealand,Villa,6,1,2674,3001000,2007,Sold,2.7,0,19,Furnished,Garden View
+41,Toulouse,France,Apartment,1,1,4242,3830000,2014,Available,3.5,2,36,Furnished,Mountain View
+42,Naples,Italy,Townhouse,2,1,5724,65000,2019,Sold,4.4,0,27,Furnished,Garden View
+43,Budapest,Hungary,Duplex,1,1,1344,635000,2004,Available,3.8,2,38,Unfurnished,Mountain View
+44,Jakarta,Indonesia,Townhouse,5,4,1653,3882000,2022,Available,4.4,2,17,Semi-Furnished,Mountain View
+45,Mexico City,Mexico,Condo,3,2,984,1314000,2020,Available,3.3,2,5,Furnished,Garden View
+46,Osaka,Japan,Townhouse,6,2,6136,326000,1988,Available,3.9,1,3,Furnished,Mountain View
+47,Guangzhou,China,Apartment,5,4,4257,4245000,1975,Available,3.5,1,34,Semi-Furnished,No View
+48,Bangkok,Thailand,Condo,4,2,2585,2206000,2002,Available,4.2,1,10,Unfurnished,Garden View
+49,Manila,Philippines,Apartment,4,1,1037,1952000,2016,Under Contract,3.0,1,24,Unfurnished,Garden View
+50,Barcelona,Spain,Penthouse,3,2,2629,4282000,2023,Available,4.6,1,1,Semi-Furnished,No View
+51,Dallas,USA,Penthouse,2,1,6749,220000,2016,Available,3.1,0,39,Furnished,Garden View
+52,Lyon,France,Duplex,6,1,4970,2114000,1988,Available,3.4,2,38,Semi-Furnished,City View
+53,Berlin,Germany,Studio,1,1,2905,3061000,2011,Rented,3.5,2,12,Furnished,No View
+54,Prague,Czech Republic,Condo,1,1,5955,3633000,2013,Sold,3.9,0,22,Semi-Furnished,Mountain View
+55,Riyadh,Saudi Arabia,Penthouse,1,1,453,3708000,2001,Available,4.9,2,29,Semi-Furnished,Garden View
+56,Johannesburg,South Africa,Villa,6,5,5678,2787000,1992,Rented,4.4,1,27,Semi-Furnished,No View
+57,Brisbane,Australia,Penthouse,2,1,2634,1128000,2003,Available,4.0,1,21,Furnished,Mountain View
+58,Mumbai,India,Villa,4,2,3256,1558000,1991,Under Contract,4.3,1,35,Furnished,No View
+59,Cologne,Germany,House,2,2,4352,3421000,2010,Sold,4.1,1,28,Furnished,City View
+60,Vancouver,Canada,Condo,4,2,2858,2634000,2017,Available,3.8,1,35,Unfurnished,Sea View
+61,Budapest,Hungary,Duplex,3,2,2409,578000,1989,Available,2.8,2,11,Furnished,Garden View
+62,Auckland,New Zealand,Duplex,3,3,5179,2380000,2023,Available,2.8,0,18,Furnished,Sea View
+63,Hamburg,Germany,Studio,1,1,2597,4385000,1977,Sold,4.2,0,40,Unfurnished,City View
+64,Los Angeles,USA,Studio,4,4,3958,862000,1996,Available,4.9,1,7,Furnished,Mountain View
+65,Milan,Italy,House,5,1,1592,3658000,1984,Rented,2.7,0,7,Semi-Furnished,Mountain View
+66,Bangkok,Thailand,Condo,5,4,4040,1366000,2003,Sold,3.6,2,39,Furnished,No View
+67,Auckland,New Zealand,House,2,1,2517,402000,2017,Available,3.9,0,0,Unfurnished,Mountain View
+68,Prague,Czech Republic,Duplex,3,1,2246,3193000,1993,Sold,3.6,2,14,Unfurnished,No View
+69,Riyadh,Saudi Arabia,Condo,4,1,4811,2928000,1989,Rented,4.6,0,3,Furnished,Sea View
+70,Kuala Lumpur,Malaysia,Studio,4,1,4189,1396000,2019,Available,3.2,2,31,Unfurnished,City View
+71,Kuala Lumpur,Malaysia,Apartment,4,3,5295,155000,1991,Available,4.2,2,37,Furnished,Sea View
+72,Cairo,Egypt,Apartment,2,2,4601,2012000,2016,Available,5.0,1,40,Unfurnished,City View
+73,Valencia,Spain,Penthouse,4,3,2980,507000,2017,Available,3.5,1,18,Semi-Furnished,Mountain View
+74,Lisbon,Portugal,Apartment,4,1,2926,1482000,1991,Rented,3.5,2,0,Semi-Furnished,No View
+75,Madrid,Spain,Townhouse,1,1,4597,2817000,1998,Available,3.6,0,13,Unfurnished,No View
+76,Lyon,France,Studio,4,4,1344,4380000,1976,Sold,3.1,0,19,Semi-Furnished,City View
+77,Lisbon,Portugal,Townhouse,1,1,1279,4264000,2004,Sold,2.9,2,18,Semi-Furnished,Sea View
+78,Rio de Janeiro,Brazil,Duplex,4,2,4091,685000,2010,Available,4.0,2,8,Furnished,Sea View
+79,Rio de Janeiro,Brazil,Penthouse,5,3,371,3278000,1993,Under Contract,3.9,2,31,Furnished,Mountain View
+80,Oslo,Norway,Duplex,3,2,4871,2464000,2023,Available,3.3,0,15,Semi-Furnished,Mountain View
+81,Osaka,Japan,Townhouse,1,1,6450,3185000,2005,Under Contract,3.5,2,9,Unfurnished,City View
+82,Lyon,France,Penthouse,1,1,1166,4101000,2008,Available,2.9,2,9,Furnished,Mountain View
+83,Melbourne,Australia,Penthouse,5,4,5673,3839000,1980,Under Contract,4.6,1,20,Semi-Furnished,Mountain View
+84,Copenhagen,Denmark,Apartment,5,1,2273,3092000,2015,Available,3.1,0,27,Furnished,City View
+85,Amsterdam,Netherlands,Villa,6,3,587,1487000,1977,Available,3.4,1,9,Furnished,No View
+86,Sao Paulo,Brazil,Villa,2,1,996,3924000,2014,Sold,3.1,2,9,Furnished,Mountain View
+87,Buenos Aires,Argentina,Studio,4,3,5812,4049000,1975,Available,3.2,2,10,Furnished,Mountain View
+88,Hyderabad,India,Studio,6,4,6005,2077000,1991,Available,5.0,1,6,Furnished,Mountain View
+89,Cairo,Egypt,Penthouse,5,3,6078,138000,1993,Under Contract,3.5,0,36,Semi-Furnished,City View
+90,Bangkok,Thailand,Duplex,3,1,5323,1017000,1997,Available,3.1,2,8,Semi-Furnished,City View
+91,Mexico City,Mexico,Apartment,3,2,623,1667000,2012,Available,4.8,1,26,Furnished,Garden View
+92,Lyon,France,Penthouse,5,5,2582,1186000,1985,Under Contract,3.7,1,21,Furnished,Mountain View
+93,Denver,USA,Villa,2,2,6941,1671000,2010,Sold,2.5,2,7,Unfurnished,Sea View
+94,Kuwait City,Kuwait,Studio,5,4,5580,523000,1998,Available,2.6,2,20,Semi-Furnished,Garden View
+95,Lima,Peru,House,6,4,6093,2936000,1994,Available,2.6,0,19,Unfurnished,City View
+96,Birmingham,UK,Condo,5,2,3533,1695000,2004,Rented,4.2,2,26,Semi-Furnished,Garden View
+97,Rio de Janeiro,Brazil,House,4,4,2641,3119000,1977,Available,3.6,0,23,Furnished,Sea View
+98,Copenhagen,Denmark,Penthouse,1,1,2610,4358000,1987,Rented,4.6,0,13,Semi-Furnished,No View
+99,Chicago,USA,Apartment,3,1,1381,955000,2011,Under Contract,3.9,2,13,Furnished,Sea View
+100,Toulouse,France,Apartment,3,1,1414,1158000,2009,Available,4.2,0,8,Furnished,Sea View
+101,Kyoto,Japan,Penthouse,1,1,2523,605000,1978,Available,2.8,0,30,Unfurnished,Sea View
+102,Geneva,Switzerland,House,4,2,5388,3284000,1977,Rented,4.1,1,29,Semi-Furnished,City View
+103,Seattle,USA,Duplex,4,4,5970,2227000,1981,Rented,2.7,0,20,Semi-Furnished,Garden View
+104,Boston,USA,Villa,3,3,5536,2486000,2012,Available,5.0,2,18,Unfurnished,No View
+105,Bangkok,Thailand,Townhouse,1,1,5713,3955000,2016,Sold,4.7,1,28,Furnished,Mountain View
+106,Bangalore,India,Duplex,4,4,6326,1434000,1981,Available,3.1,0,30,Furnished,City View
+107,London,UK,House,4,1,6449,1702000,2022,Available,2.6,2,35,Unfurnished,City View
+108,Sao Paulo,Brazil,Penthouse,6,4,6256,4359000,1978,Sold,3.4,2,32,Furnished,Garden View
+109,Riyadh,Saudi Arabia,Duplex,2,1,3218,1679000,2010,Sold,3.9,1,35,Semi-Furnished,No View
+110,Kuwait City,Kuwait,Apartment,5,3,587,1259000,1986,Sold,4.8,1,0,Furnished,Garden View
+111,Istanbul,Turkey,Townhouse,1,1,6420,4374000,2015,Available,3.8,1,26,Unfurnished,Sea View
+112,Berlin,Germany,Penthouse,3,3,3007,4239000,2024,Sold,4.7,0,10,Semi-Furnished,City View
+113,Kuwait City,Kuwait,House,3,2,5772,2206000,2002,Available,3.2,2,7,Unfurnished,Mountain View
+114,Glasgow,UK,Studio,6,6,5208,2390000,2006,Available,3.1,2,3,Furnished,Garden View
+115,Montreal,Canada,Condo,2,2,2721,575000,1995,Available,3.6,0,24,Semi-Furnished,Garden View
+116,Zurich,Switzerland,Penthouse,1,1,6428,1986000,1977,Available,2.7,1,36,Unfurnished,No View
+117,Busan,South Korea,Townhouse,3,1,3668,4349000,1976,Available,4.9,1,23,Furnished,Mountain View
+118,Leeds,UK,Condo,4,4,4642,1805000,1980,Available,3.3,1,10,Furnished,No View
+119,Buenos Aires,Argentina,House,5,5,1938,1598000,2024,Sold,4.5,0,15,Furnished,Garden View
+120,Sydney,Australia,Condo,2,1,6577,2964000,2023,Available,4.4,1,29,Semi-Furnished,No View
+121,Rotterdam,Netherlands,Penthouse,6,3,1586,345000,2003,Available,3.3,1,37,Furnished,Sea View
+122,Zurich,Switzerland,House,3,2,4052,294000,1977,Under Contract,2.7,0,39,Semi-Furnished,No View
+123,Guangzhou,China,Duplex,5,5,6836,4036000,2022,Available,4.5,2,12,Unfurnished,No View
+124,Valencia,Spain,Villa,1,1,1197,4421000,1996,Available,4.1,0,15,Semi-Furnished,Mountain View
+125,Amsterdam,Netherlands,Villa,3,2,2667,1863000,1999,Available,4.0,2,21,Furnished,Sea View
+126,Birmingham,UK,Townhouse,3,2,6278,4341000,2017,Sold,2.9,0,37,Semi-Furnished,Garden View
+127,Hyderabad,India,Studio,6,6,5774,615000,2000,Sold,2.7,2,24,Semi-Furnished,Sea View
+128,Lyon,France,House,6,6,3818,1654000,2007,Available,3.0,0,21,Unfurnished,Garden View
+129,Tokyo,Japan,Villa,2,1,2773,2304000,1981,Sold,4.3,2,2,Semi-Furnished,Sea View
+130,Manila,Philippines,Villa,5,4,1613,847000,1985,Sold,4.1,0,28,Furnished,Mountain View
+131,Shanghai,China,Condo,4,3,6513,3536000,2022,Available,3.1,1,12,Unfurnished,No View
+132,Amsterdam,Netherlands,Duplex,3,2,4469,1907000,2008,Available,3.0,2,8,Unfurnished,City View
+133,Lima,Peru,Duplex,3,3,1190,3813000,2020,Under Contract,3.2,0,17,Unfurnished,No View
+134,Toulouse,France,Townhouse,1,1,4045,4190000,1997,Available,3.5,1,15,Unfurnished,City View
+135,Beijing,China,Condo,1,1,1161,2939000,2020,Sold,2.8,1,30,Semi-Furnished,Garden View
+136,Bucharest,Romania,Duplex,4,1,999,1181000,1976,Under Contract,3.9,2,38,Semi-Furnished,Mountain View
+137,Glasgow,UK,Studio,2,2,1348,1103000,1978,Sold,4.1,0,7,Unfurnished,No View
+138,Oslo,Norway,Apartment,6,5,5060,3245000,1990,Available,2.5,1,15,Semi-Furnished,Mountain View
+139,Frankfurt,Germany,House,5,3,904,2467000,2008,Sold,3.8,0,24,Unfurnished,City View
+140,Buenos Aires,Argentina,Townhouse,3,2,6472,1633000,1976,Available,3.1,2,40,Furnished,No View
+141,Auckland,New Zealand,Penthouse,2,1,3236,1550000,2009,Sold,4.6,2,29,Semi-Furnished,Mountain View
+142,Mexico City,Mexico,Villa,2,1,6215,4248000,2024,Available,3.0,0,2,Unfurnished,Sea View
+143,Geneva,Switzerland,Townhouse,5,4,2425,3400000,1977,Available,3.4,0,21,Unfurnished,City View
+144,Beijing,China,Townhouse,4,4,3517,4383000,1996,Available,3.7,2,17,Furnished,Mountain View
+145,London,UK,Townhouse,5,2,4818,1473000,1993,Available,4.2,1,28,Semi-Furnished,Mountain View
+146,Munich,Germany,Duplex,3,2,696,3920000,2021,Available,5.0,1,40,Furnished,City View
+147,Doha,Qatar,Townhouse,3,3,6912,3070000,2022,Rented,2.9,2,28,Furnished,Garden View
+148,Boston,USA,Condo,6,3,3316,4275000,1999,Available,2.9,1,23,Unfurnished,Mountain View
+149,Denver,USA,Villa,5,3,3610,2937000,1995,Available,2.8,2,11,Unfurnished,No View
+150,Guangzhou,China,House,3,2,6117,997000,2003,Sold,4.2,1,12,Furnished,Garden View
+151,Denver,USA,Duplex,2,2,1069,4355000,2018,Rented,4.2,2,4,Semi-Furnished,No View
+152,Vancouver,Canada,Studio,2,1,6851,2309000,1998,Available,3.0,0,15,Unfurnished,City View
+153,Shanghai,China,Penthouse,4,2,5363,333000,1980,Available,4.3,1,33,Unfurnished,Mountain View
+154,Cairo,Egypt,House,2,2,5612,2047000,1979,Sold,3.4,2,40,Semi-Furnished,Garden View
+155,Lyon,France,Townhouse,5,1,1367,722000,2008,Available,3.3,2,14,Unfurnished,No View
+156,Toronto,Canada,House,3,1,5552,1264000,2010,Sold,4.0,0,32,Semi-Furnished,Garden View
+157,Lagos,Nigeria,Villa,2,2,4967,3721000,1977,Available,2.6,2,36,Unfurnished,Garden View
+158,Cairo,Egypt,Townhouse,5,1,4429,2473000,2015,Sold,3.3,0,25,Unfurnished,Mountain View
+159,Denver,USA,Apartment,2,2,3754,2111000,2005,Available,2.9,2,20,Semi-Furnished,Sea View
+160,Busan,South Korea,Villa,3,3,4951,1463000,1981,Available,3.2,0,9,Furnished,City View
+161,Vancouver,Canada,Townhouse,5,4,2383,3668000,1985,Rented,4.3,0,10,Unfurnished,No View
+162,Madrid,Spain,Duplex,3,2,539,4256000,1980,Sold,4.9,0,37,Unfurnished,City View
+163,Dallas,USA,Studio,4,4,2690,76000,2009,Available,2.8,1,23,Unfurnished,Sea View
+164,Phoenix,USA,Townhouse,1,1,3319,1327000,2010,Available,3.6,2,17,Semi-Furnished,No View
+165,Paris,France,Villa,1,1,3407,2528000,1996,Available,2.9,2,32,Unfurnished,No View
+166,Phoenix,USA,Apartment,1,1,6195,3626000,1996,Sold,2.9,2,8,Unfurnished,No View
+167,Singapore,Singapore,Villa,4,3,5213,2303000,1996,Sold,3.7,2,19,Unfurnished,City View
+168,Beijing,China,Penthouse,6,1,3762,1412000,2012,Under Contract,4.7,2,1,Semi-Furnished,Mountain View
+169,Melbourne,Australia,Condo,6,1,5130,800000,2005,Sold,4.0,1,9,Semi-Furnished,Garden View
+170,Miami,USA,House,2,1,3962,1908000,1995,Available,3.0,2,39,Unfurnished,City View
+171,Bucharest,Romania,Villa,5,2,4944,4492000,1995,Available,3.4,0,29,Semi-Furnished,Sea View
+172,Copenhagen,Denmark,Penthouse,6,6,5926,3624000,2016,Available,3.7,0,17,Semi-Furnished,Sea View
+173,Tokyo,Japan,Studio,3,3,2048,3184000,2019,Available,3.4,2,17,Unfurnished,City View
+174,Cairo,Egypt,Townhouse,4,3,6682,1335000,1984,Available,4.3,1,28,Semi-Furnished,Sea View
+175,Casablanca,Morocco,Duplex,2,1,4762,4201000,1992,Sold,2.8,2,37,Furnished,Garden View
+176,Dallas,USA,Condo,6,2,780,1883000,1981,Sold,2.8,0,0,Semi-Furnished,Garden View
+177,Sao Paulo,Brazil,Duplex,4,2,6542,1472000,1993,Sold,4.8,0,36,Furnished,No View
+178,Auckland,New Zealand,Apartment,2,2,1790,4487000,1977,Available,3.7,2,18,Furnished,City View
+179,Montreal,Canada,House,3,2,4072,2463000,2016,Available,4.8,2,29,Unfurnished,Garden View
+180,Glasgow,UK,Penthouse,2,2,5660,3245000,1991,Available,3.3,1,36,Semi-Furnished,Garden View
+181,Hamburg,Germany,Townhouse,4,3,1060,3025000,2000,Available,2.9,1,15,Furnished,Sea View
+182,Guangzhou,China,Condo,4,3,3050,2638000,1994,Sold,3.2,1,15,Furnished,City View
+183,Madrid,Spain,Studio,2,2,5970,4157000,2007,Under Contract,4.4,2,7,Semi-Furnished,Sea View
+184,Beijing,China,Condo,2,1,4267,2069000,1984,Rented,3.4,2,35,Unfurnished,No View
+185,Doha,Qatar,Condo,2,1,4654,2396000,2003,Available,4.8,0,3,Semi-Furnished,No View
+186,Dubai,UAE,Villa,2,2,4612,558000,2003,Available,4.0,0,32,Unfurnished,City View
+187,Barcelona,Spain,Villa,5,4,4092,298000,2011,Available,4.5,2,1,Unfurnished,Sea View
+188,New York,USA,Condo,5,1,721,1577000,2002,Available,5.0,0,30,Furnished,Sea View
+189,Sao Paulo,Brazil,Villa,2,2,3417,2040000,1999,Rented,3.4,0,34,Furnished,Sea View
+190,Paris,France,Villa,5,4,4682,3286000,1983,Available,2.5,0,19,Unfurnished,No View
+191,Cape Town,South Africa,Townhouse,2,1,4123,732000,1997,Available,4.7,0,2,Semi-Furnished,Mountain View
+192,Jakarta,Indonesia,Apartment,2,1,901,2689000,1981,Available,4.2,0,15,Semi-Furnished,City View
+193,Busan,South Korea,Duplex,2,1,6529,292000,2024,Sold,3.2,2,36,Unfurnished,No View
+194,Kuala Lumpur,Malaysia,Penthouse,2,2,1523,2365000,2017,Available,3.2,2,37,Semi-Furnished,Garden View
+195,Mexico City,Mexico,Townhouse,5,4,734,4239000,1997,Sold,4.5,1,26,Unfurnished,Garden View
+196,Montreal,Canada,Townhouse,2,2,2324,1381000,1989,Sold,4.5,0,35,Unfurnished,Mountain View
+197,Athens,Greece,Villa,4,2,2438,1513000,1988,Available,3.6,1,5,Semi-Furnished,Garden View
+198,Dallas,USA,Studio,4,1,946,3629000,1987,Sold,4.2,0,30,Furnished,Sea View
+199,Montreal,Canada,Apartment,2,1,6424,3371000,1982,Sold,4.8,2,38,Semi-Furnished,Garden View
+200,Seoul,South Korea,Condo,5,3,6703,1738000,1993,Sold,3.4,1,23,Semi-Furnished,Mountain View
+201,Madrid,Spain,House,6,4,6589,4118000,1995,Available,3.5,2,14,Semi-Furnished,Garden View
+202,Chicago,USA,Studio,5,5,5094,1902000,2021,Available,3.3,1,36,Furnished,Mountain View
+203,Lisbon,Portugal,Penthouse,3,2,6277,3339000,2016,Available,4.3,1,10,Furnished,No View
+204,Milan,Italy,Villa,5,1,4642,3782000,1977,Available,4.5,0,0,Unfurnished,Garden View
+205,Mexico City,Mexico,Condo,1,1,424,2296000,1988,Available,4.0,2,39,Unfurnished,Mountain View
+206,Chicago,USA,Apartment,5,5,3719,115000,1975,Sold,3.8,1,1,Semi-Furnished,Mountain View
+207,Hamburg,Germany,House,1,1,2324,2804000,1987,Available,3.4,1,5,Unfurnished,Mountain View
+208,Barcelona,Spain,Condo,6,2,2807,3733000,2018,Available,5.0,2,2,Furnished,Mountain View
+209,Shenzhen,China,Townhouse,5,4,809,82000,2015,Available,3.7,1,21,Semi-Furnished,City View
+210,Stockholm,Sweden,Apartment,2,1,6021,2161000,2011,Available,2.7,1,34,Semi-Furnished,City View
+211,Hamburg,Germany,Penthouse,1,1,5158,3395000,1984,Sold,3.5,0,19,Furnished,No View
+212,Kyoto,Japan,Townhouse,6,5,3067,3410000,1999,Available,5.0,2,5,Semi-Furnished,Sea View
+213,Dallas,USA,House,4,2,972,2739000,1996,Sold,4.0,1,1,Semi-Furnished,Sea View
+214,Rotterdam,Netherlands,Duplex,2,2,4880,1966000,1999,Sold,4.2,0,39,Unfurnished,Garden View
+215,Helsinki,Finland,House,1,1,1613,3214000,1999,Sold,4.3,1,23,Furnished,City View
+216,New York,USA,Studio,4,3,6586,496000,1992,Available,3.6,2,35,Semi-Furnished,Mountain View
+217,Leeds,UK,Apartment,1,1,4890,2702000,1980,Sold,4.7,0,18,Unfurnished,Mountain View
+218,London,UK,Condo,5,5,1739,1738000,2018,Available,3.3,1,9,Furnished,Garden View
+219,Johannesburg,South Africa,Studio,4,3,4316,1651000,1979,Rented,4.3,1,38,Semi-Furnished,Garden View
+220,Barcelona,Spain,House,2,2,405,1522000,2000,Sold,4.5,1,28,Unfurnished,Mountain View
+221,Bogota,Colombia,Villa,3,2,5291,936000,2019,Available,4.9,1,18,Semi-Furnished,Mountain View
+222,Cairo,Egypt,Condo,3,2,2646,1668000,2000,Rented,3.0,2,11,Semi-Furnished,No View
+223,Houston,USA,Duplex,6,2,3941,3748000,1993,Available,4.6,1,31,Furnished,Sea View
+224,Kyoto,Japan,Studio,6,2,6209,3559000,2002,Available,5.0,1,37,Unfurnished,No View
+225,Zurich,Switzerland,Townhouse,5,1,6827,3169000,1998,Under Contract,4.0,0,6,Furnished,Sea View
+226,Munich,Germany,Apartment,5,4,6515,4347000,1996,Available,2.5,1,14,Semi-Furnished,No View
+227,Athens,Greece,Condo,4,3,3554,3485000,2004,Sold,3.8,1,1,Unfurnished,City View
+228,Vancouver,Canada,Townhouse,1,1,6331,1594000,1984,Available,4.5,2,30,Unfurnished,Mountain View
+229,Birmingham,UK,Duplex,6,6,4056,340000,1995,Available,4.3,0,21,Semi-Furnished,City View
+230,Kuwait City,Kuwait,Villa,6,2,4577,2502000,1986,Available,3.6,1,14,Unfurnished,Garden View
+231,Frankfurt,Germany,Townhouse,4,1,6390,3979000,2014,Available,3.6,0,13,Furnished,Sea View
+232,Accra,Ghana,House,5,1,6899,874000,2009,Available,3.6,1,31,Semi-Furnished,Sea View
+233,Kuala Lumpur,Malaysia,Townhouse,5,4,5158,1592000,1982,Under Contract,4.0,2,19,Semi-Furnished,No View
+234,London,UK,Villa,3,1,2304,562000,1994,Available,2.9,1,26,Semi-Furnished,Garden View
+235,Cairo,Egypt,Townhouse,4,2,4336,2437000,2015,Rented,4.8,0,35,Furnished,Mountain View
+236,Toronto,Canada,Villa,2,2,4044,279000,2014,Available,2.5,0,12,Unfurnished,No View
+237,Zurich,Switzerland,Duplex,4,4,3754,3786000,2020,Available,2.7,0,14,Unfurnished,City View
+238,Perth,Australia,Condo,5,3,1727,2080000,2024,Sold,4.4,2,32,Furnished,No View
+239,Glasgow,UK,Studio,5,3,4790,226000,2023,Sold,3.9,1,6,Semi-Furnished,Garden View
+240,Montreal,Canada,Apartment,4,3,3205,1998000,1980,Rented,4.4,0,13,Semi-Furnished,No View
+241,Prague,Czech Republic,Penthouse,6,5,5533,780000,2002,Available,3.0,0,3,Semi-Furnished,Sea View
+242,Oslo,Norway,Studio,5,5,1729,4406000,1995,Available,3.9,2,6,Furnished,Mountain View
+243,Seattle,USA,Studio,6,2,6096,1154000,1983,Sold,4.6,2,25,Unfurnished,Garden View
+244,Cairo,Egypt,Studio,6,4,3423,377000,2003,Sold,4.4,1,32,Semi-Furnished,Sea View
+245,Prague,Czech Republic,Penthouse,4,4,3031,51000,2012,Sold,4.3,2,29,Semi-Furnished,Sea View
+246,Boston,USA,Townhouse,2,2,2085,1238000,2006,Under Contract,3.3,2,8,Semi-Furnished,Mountain View
+247,Bangalore,India,Apartment,1,1,5479,113000,2004,Rented,2.9,1,0,Unfurnished,Garden View
+248,Prague,Czech Republic,Villa,6,3,1652,456000,1992,Available,2.7,2,10,Furnished,Mountain View
+249,Mexico City,Mexico,Studio,6,6,6536,1954000,1989,Available,2.7,0,30,Furnished,Garden View
+250,Lagos,Nigeria,Condo,5,4,426,3142000,1975,Under Contract,5.0,1,8,Unfurnished,City View
+251,Osaka,Japan,Townhouse,1,1,1195,1679000,1995,Available,3.5,0,9,Furnished,No View
+252,Istanbul,Turkey,Apartment,5,2,3955,3262000,1997,Sold,2.9,1,39,Semi-Furnished,Mountain View
+253,Sharjah,UAE,House,1,1,6514,2669000,1982,Available,4.9,1,8,Furnished,Sea View
+254,Lima,Peru,House,2,2,6731,160000,2019,Under Contract,4.7,0,33,Semi-Furnished,No View
+255,Cologne,Germany,Townhouse,3,3,797,2247000,1990,Available,3.7,2,4,Semi-Furnished,City View
+256,Shanghai,China,Penthouse,2,2,5006,1670000,2001,Sold,4.4,0,1,Semi-Furnished,City View
+257,Los Angeles,USA,Studio,2,1,845,2299000,2000,Sold,3.8,1,27,Semi-Furnished,Mountain View
+258,London,UK,Villa,3,1,2888,2320000,1980,Available,4.5,2,20,Unfurnished,No View
+259,Buenos Aires,Argentina,House,3,3,3933,4292000,2021,Available,3.1,1,7,Unfurnished,No View
+260,Bangkok,Thailand,Apartment,3,3,6425,3343000,2017,Available,4.3,2,0,Furnished,Mountain View
+261,Hyderabad,India,Studio,2,2,1389,3524000,2022,Available,4.7,0,21,Unfurnished,Sea View
+262,Stockholm,Sweden,House,3,3,5073,384000,2015,Available,3.4,1,36,Furnished,Sea View
+263,Berlin,Germany,Studio,1,1,2221,2309000,2022,Available,4.7,0,2,Unfurnished,Sea View
+264,Guangzhou,China,Villa,2,1,4879,3343000,2020,Available,3.3,1,20,Unfurnished,City View
+265,Cairo,Egypt,Penthouse,1,1,1819,3627000,1989,Rented,4.9,0,29,Unfurnished,Sea View
+266,Mumbai,India,House,5,4,415,935000,1998,Sold,3.3,2,15,Unfurnished,Sea View
+267,Lagos,Nigeria,Duplex,2,1,1583,4198000,1975,Available,3.9,2,0,Unfurnished,City View
+268,Riyadh,Saudi Arabia,Townhouse,6,6,2869,955000,1981,Rented,3.5,0,9,Semi-Furnished,Sea View
+269,Manchester,UK,Apartment,2,2,6091,2085000,1998,Sold,4.0,2,8,Semi-Furnished,Mountain View
+270,Denver,USA,Apartment,4,2,2289,1204000,1993,Available,4.5,2,20,Unfurnished,Mountain View
+271,Brisbane,Australia,Condo,1,1,1465,3475000,2024,Available,2.8,1,29,Unfurnished,Mountain View
+272,Paris,France,Penthouse,2,2,2875,1222000,2004,Available,2.9,2,19,Semi-Furnished,No View
+273,Phoenix,USA,Condo,3,1,1097,1147000,2020,Available,3.8,2,19,Unfurnished,Garden View
+274,Houston,USA,Townhouse,4,2,1125,495000,2004,Sold,2.8,0,14,Furnished,Garden View
+275,Busan,South Korea,Penthouse,6,6,5631,2637000,1980,Available,4.5,0,4,Furnished,Mountain View
+276,Lyon,France,House,3,1,699,266000,2004,Rented,3.6,2,25,Unfurnished,City View
+277,Shenzhen,China,Townhouse,2,2,2108,1266000,1986,Available,2.9,2,39,Semi-Furnished,Garden View
+278,Lima,Peru,Studio,4,4,4861,312000,2005,Available,2.8,0,33,Furnished,No View
+279,Chicago,USA,Townhouse,6,3,4279,3525000,2009,Available,3.9,1,24,Unfurnished,Garden View
+280,Houston,USA,Penthouse,5,2,590,1293000,2024,Under Contract,3.7,1,37,Furnished,Garden View
+281,Birmingham,UK,Condo,6,2,2533,3681000,2009,Rented,2.6,0,36,Unfurnished,Sea View
+282,Hamburg,Germany,Villa,2,2,6954,3151000,2022,Rented,2.6,2,22,Semi-Furnished,No View
+283,Toulouse,France,Condo,4,3,1788,209000,2006,Available,4.0,0,33,Unfurnished,City View
+284,Delhi,India,Condo,2,2,6223,4138000,1986,Under Contract,3.3,0,9,Semi-Furnished,Garden View
+285,Glasgow,UK,Penthouse,1,1,6121,1804000,2017,Available,3.3,0,10,Semi-Furnished,Mountain View
+286,Buenos Aires,Argentina,Duplex,6,3,1777,4361000,2020,Sold,4.8,1,14,Semi-Furnished,No View
+287,Hamburg,Germany,Townhouse,3,3,5990,608000,1993,Sold,4.9,2,25,Semi-Furnished,City View
+288,Frankfurt,Germany,Penthouse,5,2,5589,504000,2011,Available,3.3,0,15,Unfurnished,Sea View
+289,Munich,Germany,House,6,6,5585,3994000,2021,Available,3.2,0,4,Unfurnished,Sea View
+290,Leeds,UK,Apartment,1,1,3939,1912000,2021,Available,3.5,1,22,Semi-Furnished,Mountain View
+291,Birmingham,UK,Duplex,5,2,1682,369000,2003,Under Contract,3.2,1,16,Furnished,City View
+292,Bangalore,India,Villa,4,2,6346,2480000,1979,Under Contract,2.7,2,39,Unfurnished,City View
+293,Johannesburg,South Africa,Villa,5,4,1636,492000,1978,Available,3.0,2,35,Semi-Furnished,No View
+294,Melbourne,Australia,Studio,3,1,1135,1792000,1978,Sold,3.7,0,23,Furnished,Mountain View
+295,Manchester,UK,Studio,6,6,5266,931000,2005,Available,2.9,1,5,Unfurnished,City View
+296,Calgary,Canada,Townhouse,4,4,5765,446000,1991,Sold,3.0,1,23,Furnished,Mountain View
+297,Phoenix,USA,Studio,4,4,2507,3773000,1989,Sold,2.9,2,6,Furnished,Sea View
+298,Copenhagen,Denmark,Townhouse,5,2,4885,3790000,1978,Under Contract,3.5,2,30,Semi-Furnished,Garden View
+299,Valencia,Spain,Studio,1,1,6201,2279000,1977,Rented,4.5,2,39,Furnished,City View
+300,Accra,Ghana,Duplex,2,1,2085,603000,1987,Available,5.0,1,12,Semi-Furnished,Garden View
+301,Kuala Lumpur,Malaysia,Studio,3,3,6963,428000,1979,Sold,3.9,1,33,Unfurnished,City View
+302,Budapest,Hungary,Townhouse,1,1,1575,2567000,1984,Sold,4.9,0,6,Semi-Furnished,City View
+303,Toronto,Canada,Penthouse,4,3,3487,2206000,2016,Sold,2.6,1,25,Furnished,No View
+304,Bangkok,Thailand,Townhouse,1,1,3065,1100000,2019,Sold,4.8,1,1,Unfurnished,Sea View
+305,Calgary,Canada,Studio,4,1,2217,1380000,1983,Sold,4.4,1,17,Semi-Furnished,Mountain View
+306,Bangkok,Thailand,House,2,2,2081,3345000,2001,Sold,4.7,0,32,Furnished,City View
+307,Calgary,Canada,Townhouse,2,1,1773,3943000,1987,Available,2.6,0,29,Furnished,Sea View
+308,Bucharest,Romania,Condo,3,2,4152,1810000,2007,Rented,4.2,0,23,Unfurnished,No View
+309,Rotterdam,Netherlands,Villa,4,3,3170,3776000,1985,Available,4.6,0,18,Furnished,Mountain View
+310,Dallas,USA,Villa,5,2,2163,1044000,2016,Available,4.1,2,1,Semi-Furnished,City View
+311,Valencia,Spain,Villa,6,2,5274,1038000,1975,Sold,4.9,2,17,Unfurnished,Mountain View
+312,Hyderabad,India,Duplex,3,1,4173,3060000,1994,Under Contract,3.5,0,0,Semi-Furnished,Sea View
+313,Athens,Greece,Studio,3,3,1235,325000,2005,Rented,4.1,1,16,Semi-Furnished,Sea View
+314,Cologne,Germany,Villa,5,2,815,1842000,2013,Available,2.8,0,31,Unfurnished,Sea View
+315,Rio de Janeiro,Brazil,Townhouse,4,1,5126,4477000,2020,Under Contract,3.4,2,14,Semi-Furnished,No View
+316,Buenos Aires,Argentina,Duplex,6,3,4505,3811000,1994,Under Contract,4.7,0,18,Furnished,Mountain View
+317,Lyon,France,Studio,6,5,6599,4263000,1986,Under Contract,4.1,0,22,Furnished,Sea View
+318,Rio de Janeiro,Brazil,Penthouse,3,2,5146,2108000,1993,Available,2.6,2,37,Semi-Furnished,No View
+319,Denver,USA,Duplex,2,1,5926,2403000,1999,Available,4.7,0,8,Furnished,Sea View
+320,Sao Paulo,Brazil,Duplex,2,2,6212,3514000,1986,Available,4.1,0,20,Semi-Furnished,City View
+321,New York,USA,Duplex,3,1,6585,792000,2024,Sold,3.7,0,8,Semi-Furnished,Mountain View
+322,Buenos Aires,Argentina,Townhouse,4,4,4260,61000,1999,Sold,4.3,0,20,Semi-Furnished,Garden View
+323,Chicago,USA,Apartment,6,6,2388,3133000,1989,Available,2.8,1,32,Semi-Furnished,Sea View
+324,Munich,Germany,House,1,1,2732,3286000,2004,Sold,3.3,2,8,Unfurnished,Mountain View
+325,Chennai,India,Condo,2,2,506,1040000,1989,Rented,3.0,0,37,Semi-Furnished,Garden View
+326,Paris,France,Penthouse,6,6,6839,1713000,1977,Sold,4.4,2,3,Semi-Furnished,City View
+327,Riyadh,Saudi Arabia,House,6,1,745,556000,2019,Available,2.8,1,30,Semi-Furnished,Garden View
+328,Abu Dhabi,UAE,Apartment,3,2,5770,2995000,1981,Available,4.0,0,26,Furnished,No View
+329,Brussels,Belgium,House,3,1,6778,2260000,1981,Sold,4.4,2,12,Unfurnished,Mountain View
+330,Vancouver,Canada,Villa,1,1,2051,4202000,2019,Available,2.5,2,5,Furnished,No View
+331,Doha,Qatar,Duplex,2,1,6735,375000,2007,Sold,4.8,2,14,Unfurnished,Sea View
+332,Melbourne,Australia,Duplex,1,1,1781,3841000,1977,Available,4.2,1,7,Furnished,City View
+333,Los Angeles,USA,Villa,6,6,1746,1635000,1996,Available,4.1,2,5,Unfurnished,Sea View
+334,Frankfurt,Germany,House,4,4,4089,3767000,1992,Sold,3.7,1,10,Furnished,Garden View
+335,Budapest,Hungary,Apartment,2,1,3758,2193000,2012,Sold,3.6,2,24,Unfurnished,No View
+336,Houston,USA,Villa,4,4,1275,2005000,2001,Available,4.1,0,33,Semi-Furnished,No View
+337,Brussels,Belgium,Condo,6,3,4602,3110000,2008,Sold,3.6,2,15,Unfurnished,Sea View
+338,Riyadh,Saudi Arabia,Townhouse,2,1,445,4207000,2016,Sold,3.7,1,10,Furnished,Mountain View
+339,Mumbai,India,Condo,3,2,762,1033000,2007,Sold,3.5,0,5,Unfurnished,Mountain View
+340,Cairo,Egypt,Duplex,1,1,4012,569000,1995,Available,4.1,0,25,Unfurnished,City View
+341,Athens,Greece,Apartment,1,1,4514,963000,2010,Sold,4.9,1,3,Furnished,Mountain View
+342,Delhi,India,Duplex,6,6,3326,2058000,2020,Available,4.1,0,21,Unfurnished,Sea View
+343,Lisbon,Portugal,Penthouse,6,1,725,2236000,1985,Under Contract,4.4,1,6,Unfurnished,No View
+344,Dubai,UAE,Condo,1,1,2116,3718000,2004,Available,3.3,1,2,Semi-Furnished,No View
+345,Paris,France,Duplex,4,2,4436,2405000,1975,Available,4.8,2,30,Semi-Furnished,Garden View
+346,Prague,Czech Republic,Villa,6,2,1198,2973000,1999,Sold,3.3,1,26,Semi-Furnished,Garden View
+347,Perth,Australia,Townhouse,3,2,4059,656000,1983,Sold,4.7,2,19,Semi-Furnished,No View
+348,Singapore,Singapore,Condo,2,1,5463,1336000,2020,Available,4.2,2,11,Semi-Furnished,No View
+349,Prague,Czech Republic,Penthouse,6,1,6582,2548000,1997,Sold,4.9,2,26,Semi-Furnished,No View
+350,Toronto,Canada,Townhouse,1,1,557,688000,1999,Sold,3.0,0,18,Semi-Furnished,Sea View
+351,Toulouse,France,Apartment,6,3,2021,2454000,2023,Available,3.6,2,35,Furnished,No View
+352,Guangzhou,China,Condo,5,3,6026,250000,2017,Available,3.5,2,20,Semi-Furnished,City View
+353,Los Angeles,USA,Studio,2,2,2197,3183000,2015,Sold,4.4,2,38,Furnished,Garden View
+354,Vancouver,Canada,Duplex,2,1,1881,3318000,1986,Available,2.6,1,35,Unfurnished,Garden View
+355,Berlin,Germany,Studio,1,1,4170,4221000,2020,Available,4.8,2,3,Semi-Furnished,No View
+356,Riyadh,Saudi Arabia,Studio,4,3,947,1458000,2020,Available,3.0,0,32,Furnished,Mountain View
+357,Copenhagen,Denmark,Townhouse,1,1,2162,2998000,1988,Available,3.2,2,33,Unfurnished,No View
+358,Accra,Ghana,Apartment,1,1,4000,4074000,1990,Sold,4.1,0,20,Unfurnished,City View
+359,Guangzhou,China,Studio,5,3,552,3707000,2008,Available,4.5,1,31,Furnished,Sea View
+360,Bogota,Colombia,Condo,3,3,1024,787000,1981,Rented,3.8,0,40,Furnished,Garden View
+361,Doha,Qatar,Condo,6,4,1201,2438000,1988,Sold,4.9,1,4,Semi-Furnished,Garden View
+362,Houston,USA,Duplex,6,3,660,367000,1980,Available,3.1,0,36,Furnished,Sea View
+363,Sao Paulo,Brazil,Townhouse,4,4,3897,115000,1995,Sold,3.8,2,39,Furnished,No View
+364,Phoenix,USA,House,3,3,1219,3550000,1993,Available,2.7,1,24,Unfurnished,City View
+365,Valencia,Spain,Villa,5,2,1467,1784000,2022,Sold,3.9,2,9,Unfurnished,Sea View
+366,Los Angeles,USA,Villa,1,1,391,2701000,2011,Sold,4.9,1,13,Semi-Furnished,Sea View
+367,Sharjah,UAE,Townhouse,6,5,1516,861000,1985,Sold,3.1,0,11,Semi-Furnished,No View
+368,Dallas,USA,Duplex,6,5,949,3036000,1993,Available,3.0,2,31,Unfurnished,Sea View
+369,Lyon,France,Condo,1,1,5425,4055000,1979,Available,3.6,2,19,Semi-Furnished,No View
+370,Nice,France,Penthouse,3,2,1731,1437000,1975,Sold,4.3,2,27,Unfurnished,Sea View
+371,Marseille,France,Penthouse,4,4,3998,3495000,1997,Available,2.8,2,38,Furnished,Sea View
+372,Marseille,France,Condo,3,3,5483,3284000,1979,Under Contract,4.6,2,1,Semi-Furnished,No View
+373,Busan,South Korea,Condo,1,1,4802,2146000,2009,Sold,3.4,0,37,Semi-Furnished,Sea View
+374,Marseille,France,Duplex,5,5,1091,1663000,2000,Available,3.1,2,10,Semi-Furnished,Garden View
+375,Rotterdam,Netherlands,Villa,2,1,6378,2196000,2021,Available,3.0,1,14,Furnished,Sea View
+376,Beijing,China,Condo,1,1,4592,1771000,1998,Rented,4.7,0,20,Furnished,No View
+377,Buenos Aires,Argentina,Studio,6,3,5090,2583000,2009,Available,3.4,2,4,Semi-Furnished,Sea View
+378,Shenzhen,China,Condo,5,4,3240,2211000,1997,Available,4.0,2,8,Unfurnished,Garden View
+379,Osaka,Japan,House,5,3,2082,874000,1984,Available,4.3,0,14,Unfurnished,Sea View
+380,Brussels,Belgium,House,4,4,4274,2675000,1988,Sold,3.5,0,2,Furnished,No View
+381,Lagos,Nigeria,Villa,2,1,5038,289000,1984,Available,3.0,1,38,Semi-Furnished,City View
+382,Brussels,Belgium,Studio,1,1,4029,4468000,2013,Under Contract,2.9,1,38,Furnished,No View
+383,Frankfurt,Germany,Studio,2,2,4064,2674000,2013,Available,3.5,0,1,Furnished,No View
+384,Zurich,Switzerland,Townhouse,2,1,1803,4061000,2005,Sold,4.7,2,32,Furnished,City View
+385,Rome,Italy,Villa,5,5,359,3066000,2024,Available,3.6,0,33,Unfurnished,Garden View
+386,Rome,Italy,Townhouse,3,3,6941,4089000,2022,Under Contract,3.9,1,8,Unfurnished,Mountain View
+387,Osaka,Japan,House,3,3,4804,1190000,2001,Available,4.4,0,36,Semi-Furnished,City View
+388,Vienna,Austria,Apartment,4,2,5984,1863000,1995,Available,3.6,2,16,Unfurnished,No View
+389,Cape Town,South Africa,Penthouse,5,3,5925,3407000,2000,Available,4.5,1,11,Unfurnished,No View
+390,Athens,Greece,Duplex,3,2,5082,3493000,1997,Available,2.8,2,7,Semi-Furnished,Garden View
+391,Rotterdam,Netherlands,Villa,1,1,4514,3546000,2000,Under Contract,4.0,2,3,Furnished,Mountain View
+392,Buenos Aires,Argentina,Apartment,1,1,4213,1982000,2013,Available,3.1,0,38,Furnished,Mountain View
+393,Busan,South Korea,Studio,6,5,820,3698000,2024,Sold,3.6,0,33,Unfurnished,Garden View
+394,Miami,USA,Condo,5,2,5871,1644000,1977,Sold,4.9,0,17,Unfurnished,Sea View
+395,Doha,Qatar,Townhouse,4,2,4591,3327000,1975,Available,2.7,1,35,Semi-Furnished,Sea View
+396,Hyderabad,India,Studio,2,1,4075,2604000,2000,Available,3.5,0,35,Furnished,No View
+397,Vancouver,Canada,Penthouse,1,1,4756,1156000,2011,Available,3.4,1,15,Unfurnished,Mountain View
+398,Warsaw,Poland,Duplex,5,1,4298,1190000,1982,Available,4.5,0,14,Unfurnished,Mountain View
+399,Chennai,India,Apartment,6,3,2383,455000,1993,Sold,4.6,0,35,Furnished,Mountain View
+400,Singapore,Singapore,Penthouse,2,2,1847,3087000,2022,Rented,3.7,0,15,Semi-Furnished,Garden View
+401,Melbourne,Australia,Condo,2,1,2395,1628000,2014,Sold,2.8,0,31,Semi-Furnished,City View
+402,Copenhagen,Denmark,Apartment,4,3,5434,2236000,1995,Rented,4.7,1,31,Furnished,No View
+403,Perth,Australia,Townhouse,2,1,793,3605000,2008,Available,3.9,2,22,Unfurnished,Garden View
+404,Barcelona,Spain,House,6,5,4118,3114000,1995,Available,3.0,2,6,Unfurnished,Sea View
+405,Jakarta,Indonesia,Studio,2,2,2292,2142000,1992,Sold,3.4,1,27,Furnished,Mountain View
+406,Budapest,Hungary,Penthouse,3,2,2640,842000,2003,Available,3.9,0,6,Semi-Furnished,Sea View
+407,Kyoto,Japan,Townhouse,4,2,1544,707000,2022,Under Contract,2.9,1,8,Semi-Furnished,No View
+408,Oslo,Norway,Penthouse,4,3,2405,3869000,2010,Available,2.7,0,3,Furnished,Sea View
+409,Valencia,Spain,House,4,3,2478,1647000,1998,Sold,4.5,1,1,Unfurnished,City View
+410,Hyderabad,India,Condo,5,5,5673,2441000,2016,Rented,3.2,1,32,Unfurnished,Mountain View
+411,London,UK,Townhouse,5,3,4149,4306000,2015,Under Contract,4.1,1,26,Semi-Furnished,No View
+412,Cairo,Egypt,Townhouse,1,1,1677,1058000,1996,Available,3.2,1,38,Semi-Furnished,Mountain View
+413,Brisbane,Australia,Duplex,3,3,5158,4346000,2008,Available,3.0,0,8,Semi-Furnished,Garden View
+414,Riyadh,Saudi Arabia,Studio,6,6,6491,979000,1980,Available,2.7,1,35,Furnished,City View
+415,Seoul,South Korea,House,1,1,5413,416000,1984,Rented,3.5,0,15,Semi-Furnished,Sea View
+416,Amsterdam,Netherlands,Villa,2,1,584,2999000,1977,Under Contract,3.3,1,29,Semi-Furnished,Sea View
+417,Lisbon,Portugal,Duplex,2,1,5190,2076000,2013,Sold,4.7,1,33,Semi-Furnished,No View
+418,Calgary,Canada,Penthouse,4,2,6942,2011000,1980,Available,3.1,1,0,Furnished,No View
+419,Marseille,France,Penthouse,3,2,4733,3107000,1975,Available,4.4,1,0,Unfurnished,Sea View
+420,Kuala Lumpur,Malaysia,Condo,1,1,1894,3974000,2001,Available,3.1,2,24,Unfurnished,Garden View
+421,Melbourne,Australia,House,4,2,4582,3608000,2023,Sold,4.2,1,18,Semi-Furnished,No View
+422,Brisbane,Australia,Townhouse,2,1,1844,1332000,1983,Sold,4.0,1,39,Unfurnished,Garden View
+423,Mumbai,India,Apartment,2,1,4732,869000,1976,Available,3.2,2,28,Semi-Furnished,City View
+424,Osaka,Japan,House,2,1,4393,1565000,1988,Available,4.5,1,29,Semi-Furnished,City View
+425,Delhi,India,House,2,1,2533,1790000,2024,Sold,3.0,1,24,Furnished,City View
+426,Helsinki,Finland,Condo,4,4,2374,4476000,2022,Available,4.3,0,33,Semi-Furnished,Garden View
+427,Valencia,Spain,Townhouse,6,3,2996,2846000,1985,Available,4.8,2,7,Unfurnished,Mountain View
+428,Buenos Aires,Argentina,Studio,2,2,776,1011000,2017,Available,4.1,1,0,Furnished,Sea View
+429,Nairobi,Kenya,House,4,2,423,2632000,1977,Sold,4.2,0,23,Furnished,Garden View
+430,Berlin,Germany,Duplex,1,1,6572,308000,2015,Available,2.9,2,6,Furnished,Mountain View
+431,Osaka,Japan,Penthouse,5,3,6948,3310000,2003,Available,3.4,2,8,Unfurnished,City View
+432,Milan,Italy,Duplex,5,3,4796,2226000,2019,Sold,3.9,1,29,Unfurnished,No View
+433,Lisbon,Portugal,Villa,1,1,4031,3695000,1993,Sold,3.6,2,32,Unfurnished,Garden View
+434,Chicago,USA,Penthouse,5,2,2977,323000,2021,Rented,4.5,0,33,Semi-Furnished,Mountain View
+435,Lisbon,Portugal,Villa,5,3,2992,2898000,2001,Available,3.8,0,2,Furnished,Garden View
+436,Miami,USA,Condo,1,1,1919,182000,1981,Sold,3.5,1,33,Semi-Furnished,No View
+437,Sydney,Australia,Apartment,3,1,5313,356000,2020,Rented,3.0,1,5,Unfurnished,City View
+438,Shanghai,China,Townhouse,3,3,827,1226000,2014,Available,2.7,1,4,Furnished,No View
+439,Birmingham,UK,House,6,2,4705,885000,1999,Sold,3.1,2,11,Semi-Furnished,No View
+440,Rio de Janeiro,Brazil,House,6,5,3282,2086000,2018,Sold,4.7,0,11,Semi-Furnished,Mountain View
+441,Zurich,Switzerland,Penthouse,6,2,4723,2016000,2013,Available,3.3,1,23,Unfurnished,Mountain View
+442,Brussels,Belgium,Penthouse,5,2,4963,994000,2009,Sold,4.8,1,23,Unfurnished,Mountain View
+443,Seoul,South Korea,Apartment,6,1,2680,113000,2013,Available,4.7,0,19,Furnished,Garden View
+444,Singapore,Singapore,Apartment,6,3,4885,2521000,2007,Rented,2.9,0,29,Unfurnished,Garden View
+445,Marseille,France,Studio,3,3,2396,1183000,1989,Available,3.9,2,13,Semi-Furnished,City View
+446,Brussels,Belgium,Penthouse,4,2,4349,3175000,2019,Under Contract,2.7,2,19,Furnished,No View
+447,Shenzhen,China,House,1,1,3200,1898000,2002,Under Contract,4.7,0,38,Furnished,Mountain View
+448,Dallas,USA,Studio,5,1,2965,2560000,2009,Available,4.2,0,3,Semi-Furnished,Mountain View
+449,Rotterdam,Netherlands,House,2,2,2723,700000,2000,Available,3.7,2,3,Semi-Furnished,Mountain View
+450,Melbourne,Australia,House,4,4,6689,621000,2019,Available,3.9,1,25,Semi-Furnished,No View
+451,Dubai,UAE,Condo,2,1,2531,1958000,2024,Sold,3.9,0,26,Unfurnished,Sea View
+452,Hyderabad,India,Condo,3,2,5215,148000,2016,Available,5.0,2,28,Semi-Furnished,Garden View
+453,Amsterdam,Netherlands,Apartment,2,1,5964,736000,1998,Sold,2.7,2,3,Furnished,No View
+454,Toulouse,France,Studio,1,1,6033,1401000,1982,Available,3.3,2,34,Furnished,Garden View
+455,Copenhagen,Denmark,Studio,5,4,5453,4466000,2021,Sold,4.2,1,37,Semi-Furnished,No View
+456,Phoenix,USA,Studio,2,1,2676,3560000,1987,Sold,2.6,2,0,Furnished,Mountain View
+457,Riyadh,Saudi Arabia,Studio,6,6,3300,125000,1981,Under Contract,4.1,0,24,Semi-Furnished,City View
+458,Singapore,Singapore,Duplex,5,5,1071,927000,1986,Rented,3.9,2,1,Furnished,Garden View
+459,Stockholm,Sweden,Studio,3,2,3572,740000,2022,Available,3.4,2,19,Furnished,No View
+460,Perth,Australia,Apartment,6,3,3521,4251000,1976,Rented,3.1,1,25,Semi-Furnished,Garden View
+461,Manchester,UK,Townhouse,5,5,5474,1054000,2018,Available,2.9,1,38,Unfurnished,Mountain View
+462,Copenhagen,Denmark,Villa,2,1,5109,3091000,2009,Available,2.8,2,33,Furnished,Mountain View
+463,Toulouse,France,Villa,3,1,4915,4271000,2009,Available,3.3,0,1,Unfurnished,Mountain View
+464,Sao Paulo,Brazil,Studio,4,3,1594,878000,2024,Available,2.6,2,39,Unfurnished,No View
+465,Istanbul,Turkey,Condo,5,2,2241,156000,2018,Available,4.4,0,32,Semi-Furnished,Mountain View
+466,Helsinki,Finland,Penthouse,2,2,4375,653000,2005,Available,2.6,0,17,Unfurnished,Garden View
+467,Casablanca,Morocco,Condo,2,1,1800,3907000,2003,Available,3.3,1,15,Unfurnished,Mountain View
+468,Phoenix,USA,Townhouse,6,3,3578,4229000,2014,Sold,3.8,2,2,Semi-Furnished,City View
+469,Rotterdam,Netherlands,Duplex,1,1,4599,1804000,2009,Sold,3.9,2,40,Furnished,Garden View
+470,Vancouver,Canada,Duplex,4,3,6687,2098000,1993,Available,4.0,0,33,Furnished,Mountain View
+471,Lima,Peru,Duplex,1,1,1822,2651000,2024,Under Contract,3.9,1,26,Unfurnished,Mountain View
+472,Houston,USA,Villa,4,2,4074,1155000,1980,Sold,4.8,0,7,Furnished,City View
+473,Bucharest,Romania,Duplex,6,3,1048,3194000,2008,Sold,4.9,2,10,Unfurnished,No View
+474,Shenzhen,China,Apartment,2,2,4982,3888000,2017,Available,2.9,2,3,Unfurnished,Sea View
+475,Calgary,Canada,Duplex,3,3,1830,4047000,1982,Rented,2.5,1,0,Unfurnished,Mountain View
+476,Naples,Italy,Apartment,5,4,2298,2666000,1988,Available,3.5,0,38,Semi-Furnished,City View
+477,Yokohama,Japan,Studio,5,5,2050,864000,1978,Available,3.4,0,2,Semi-Furnished,No View
+478,Bangkok,Thailand,Studio,3,1,751,1900000,1981,Available,4.2,2,38,Semi-Furnished,No View
+479,Hamburg,Germany,Duplex,6,5,3300,455000,1977,Available,3.4,1,4,Unfurnished,No View
+480,Boston,USA,Studio,4,2,1349,3873000,2019,Available,3.5,0,13,Semi-Furnished,City View
+481,Leeds,UK,House,4,3,3848,3821000,2013,Available,3.9,2,22,Furnished,No View
+482,Istanbul,Turkey,Duplex,5,4,4384,3981000,1986,Available,3.2,0,0,Furnished,City View
+483,Madrid,Spain,House,6,2,6900,4495000,2014,Available,3.3,2,40,Furnished,City View
+484,Buenos Aires,Argentina,Condo,6,3,2434,1413000,1979,Sold,3.3,0,7,Semi-Furnished,Sea View
+485,Bangalore,India,Townhouse,6,5,5396,3751000,1976,Available,4.6,2,30,Unfurnished,City View
+486,Lima,Peru,Villa,4,2,5488,4019000,2004,Sold,3.3,1,3,Semi-Furnished,Sea View
+487,Istanbul,Turkey,Penthouse,5,5,503,2615000,1988,Available,4.8,1,4,Furnished,Sea View
+488,Houston,USA,Penthouse,4,2,5027,1777000,2013,Sold,4.7,1,20,Semi-Furnished,City View
+489,Brisbane,Australia,Townhouse,1,1,2296,2056000,1998,Rented,3.0,1,11,Furnished,Sea View
+490,Miami,USA,Condo,1,1,4495,3604000,1976,Rented,2.9,1,30,Semi-Furnished,No View
+491,Calgary,Canada,Penthouse,2,1,4578,4468000,2018,Available,2.6,1,33,Furnished,City View
+492,Calgary,Canada,Apartment,6,5,1063,2122000,1996,Available,3.8,2,19,Furnished,No View
+493,Calgary,Canada,Condo,3,1,1927,1274000,1993,Available,3.6,0,17,Furnished,Garden View
+494,Perth,Australia,House,1,1,2042,1602000,2009,Available,2.9,2,18,Semi-Furnished,Garden View
+495,Munich,Germany,House,3,3,3124,2019000,2009,Available,3.7,2,3,Furnished,Mountain View
+496,Dallas,USA,House,4,4,1816,2699000,2020,Sold,4.6,2,28,Semi-Furnished,Sea View
+497,Calgary,Canada,Penthouse,2,1,6541,2117000,2023,Available,4.5,2,29,Furnished,Mountain View
+498,Calgary,Canada,Duplex,4,2,2183,3880000,1984,Sold,4.8,1,11,Semi-Furnished,Sea View
+499,Mumbai,India,Duplex,4,1,885,543000,2005,Available,4.6,1,22,Semi-Furnished,No View
+500,Lyon,France,House,4,1,3019,2937000,2010,Sold,3.8,1,37,Unfurnished,Garden View
+501,Manila,Philippines,Condo,5,2,4301,335000,1999,Available,4.2,1,27,Semi-Furnished,Sea View
+502,Copenhagen,Denmark,Condo,2,1,6406,2601000,2020,Available,4.0,1,20,Semi-Furnished,City View
+503,Amsterdam,Netherlands,Villa,3,2,920,525000,2013,Under Contract,4.4,1,20,Unfurnished,City View
+504,Manchester,UK,Condo,2,1,6551,2988000,1984,Available,3.2,2,36,Unfurnished,Garden View
+505,Abu Dhabi,UAE,Penthouse,3,3,6857,1398000,2018,Rented,3.6,1,5,Semi-Furnished,City View
+506,Jakarta,Indonesia,Townhouse,2,2,861,4059000,1998,Rented,2.5,2,22,Furnished,Sea View
+507,Houston,USA,Condo,4,4,5471,3215000,1995,Available,3.6,0,11,Unfurnished,Garden View
+508,Cologne,Germany,Townhouse,3,2,1613,4489000,1993,Sold,2.8,0,1,Furnished,Mountain View
+509,Riyadh,Saudi Arabia,Townhouse,2,1,1474,3634000,2016,Under Contract,4.7,2,38,Unfurnished,No View
+510,Frankfurt,Germany,Duplex,5,4,4872,1756000,2003,Available,3.6,0,36,Unfurnished,Garden View
+511,Helsinki,Finland,Studio,4,3,624,2574000,1977,Sold,2.8,1,5,Furnished,No View
+512,Accra,Ghana,Studio,4,1,4637,434000,2014,Available,4.4,2,4,Semi-Furnished,No View
+513,Nairobi,Kenya,Studio,5,1,3164,3512000,2009,Available,3.8,1,36,Semi-Furnished,Sea View
+514,Rio de Janeiro,Brazil,Penthouse,3,2,1722,3140000,1977,Sold,3.3,2,16,Furnished,Mountain View
+515,Nairobi,Kenya,Villa,5,1,5726,3648000,1993,Sold,3.2,0,8,Semi-Furnished,City View
+516,Perth,Australia,Studio,2,2,2604,103000,1991,Available,2.9,2,9,Semi-Furnished,Mountain View
+517,Beijing,China,Villa,3,3,2284,846000,2006,Sold,2.6,0,9,Semi-Furnished,Garden View
+518,Naples,Italy,Townhouse,4,2,5762,3278000,2003,Available,3.9,1,3,Semi-Furnished,Sea View
+519,Accra,Ghana,House,1,1,4151,2164000,2000,Available,4.9,2,14,Unfurnished,Mountain View
+520,Valencia,Spain,Studio,2,2,447,4175000,1993,Available,4.2,2,2,Furnished,No View
+521,Buenos Aires,Argentina,Penthouse,4,3,3094,1231000,1992,Available,4.1,1,29,Semi-Furnished,Garden View
+522,Dublin,Ireland,Condo,5,3,5901,4470000,2019,Available,2.5,0,4,Furnished,Mountain View
+523,Birmingham,UK,House,6,4,3229,3275000,1989,Available,2.6,2,5,Furnished,No View
+524,Riyadh,Saudi Arabia,Condo,5,1,6150,425000,1982,Sold,3.4,2,36,Furnished,City View
+525,Budapest,Hungary,Villa,3,2,4175,4215000,2017,Sold,4.8,1,27,Semi-Furnished,Sea View
+526,Sydney,Australia,Villa,1,1,6716,1747000,1978,Available,2.7,1,11,Unfurnished,City View
+527,Milan,Italy,Condo,5,4,1811,2235000,2016,Available,4.4,0,39,Semi-Furnished,City View
+528,Amsterdam,Netherlands,Studio,1,1,947,2588000,1979,Available,3.6,1,9,Semi-Furnished,City View
+529,Miami,USA,Townhouse,3,1,6084,4075000,1996,Sold,3.8,1,30,Unfurnished,Mountain View
+530,Dublin,Ireland,House,5,2,377,4296000,1999,Under Contract,3.7,2,34,Unfurnished,Sea View
+531,Warsaw,Poland,Studio,4,1,5529,444000,2016,Sold,4.9,0,29,Unfurnished,Garden View
+532,Hamburg,Germany,Apartment,4,2,2798,1780000,2019,Available,4.2,1,5,Semi-Furnished,Mountain View
+533,Auckland,New Zealand,Condo,2,1,1931,3250000,1976,Sold,3.7,0,34,Semi-Furnished,Sea View
+534,Naples,Italy,Duplex,1,1,3129,1546000,1978,Sold,3.5,0,33,Unfurnished,No View
+535,Nice,France,Condo,1,1,6374,2220000,1984,Available,4.8,2,2,Furnished,Garden View
+536,Los Angeles,USA,Villa,6,1,2867,2075000,1981,Available,4.0,0,7,Unfurnished,No View
+537,Jakarta,Indonesia,Condo,1,1,3841,3659000,1996,Rented,4.2,1,7,Semi-Furnished,No View
+538,Copenhagen,Denmark,Villa,3,1,6610,2685000,1977,Available,2.8,0,26,Furnished,Sea View
+539,Lisbon,Portugal,Villa,4,2,5117,635000,1977,Sold,4.1,1,10,Furnished,Mountain View
+540,London,UK,Apartment,1,1,1080,2947000,2020,Under Contract,3.5,1,8,Furnished,Garden View
+541,Buenos Aires,Argentina,Studio,5,4,3725,4224000,1990,Sold,2.6,0,31,Semi-Furnished,City View
+542,Mexico City,Mexico,Studio,3,2,387,1091000,2010,Available,3.8,0,39,Unfurnished,No View
+543,Zurich,Switzerland,Condo,4,2,2614,904000,1978,Sold,4.2,1,31,Furnished,Garden View
+544,Doha,Qatar,Apartment,1,1,2685,1979000,1988,Available,4.5,1,2,Furnished,City View
+545,Oslo,Norway,Villa,2,1,4323,558000,2007,Under Contract,4.3,2,37,Unfurnished,Mountain View
+546,Dubai,UAE,Penthouse,2,1,3021,477000,1989,Sold,4.7,1,14,Furnished,Mountain View
+547,Nairobi,Kenya,Duplex,1,1,1537,4178000,1988,Available,3.5,0,29,Semi-Furnished,Garden View
+548,Mexico City,Mexico,Penthouse,3,1,3101,183000,1983,Sold,3.2,0,29,Unfurnished,Mountain View
+549,Munich,Germany,Penthouse,2,2,5294,3561000,1985,Sold,4.0,0,36,Semi-Furnished,Garden View
+550,Manchester,UK,Townhouse,5,4,2123,2152000,2012,Available,2.5,1,15,Furnished,Sea View
+551,Johannesburg,South Africa,Condo,5,2,5049,1903000,1975,Available,5.0,2,32,Furnished,Mountain View
+552,Stockholm,Sweden,Townhouse,4,1,4056,1113000,2006,Sold,2.5,2,26,Furnished,Garden View
+553,Chennai,India,Studio,2,1,480,3024000,2005,Available,3.6,2,37,Furnished,Mountain View
+554,Madrid,Spain,Villa,6,4,1865,2836000,1998,Sold,2.5,2,4,Unfurnished,Sea View
+555,Stockholm,Sweden,Apartment,3,2,6517,3153000,1992,Sold,3.9,0,5,Semi-Furnished,Sea View
+556,Auckland,New Zealand,Apartment,5,3,772,1748000,1982,Available,2.6,1,11,Semi-Furnished,No View
+557,Bucharest,Romania,House,5,2,1483,1104000,1996,Available,3.7,2,13,Semi-Furnished,Garden View
+558,Mumbai,India,Penthouse,3,3,5922,1276000,2002,Available,3.4,1,32,Semi-Furnished,City View
+559,Valencia,Spain,Studio,4,3,6902,4256000,2018,Under Contract,4.9,0,12,Unfurnished,City View
+560,London,UK,Townhouse,2,2,980,775000,1981,Available,2.9,0,13,Semi-Furnished,City View
+561,Vancouver,Canada,Townhouse,6,5,1431,1586000,2005,Available,4.1,1,12,Furnished,City View
+562,Osaka,Japan,Penthouse,4,3,5721,3549000,2016,Available,4.2,2,35,Unfurnished,Mountain View
+563,Montreal,Canada,Villa,3,1,6815,1051000,1991,Available,3.2,0,9,Unfurnished,Sea View
+564,Barcelona,Spain,Villa,5,2,6181,1312000,2009,Rented,4.6,2,9,Furnished,Garden View
+565,Glasgow,UK,Apartment,3,3,1386,1201000,2003,Available,3.9,0,20,Unfurnished,Garden View
+566,Beijing,China,Duplex,5,2,4721,582000,1994,Available,4.8,0,29,Unfurnished,Garden View
+567,New York,USA,Penthouse,6,6,2771,4036000,2005,Rented,4.4,2,9,Semi-Furnished,Mountain View
+568,Bangalore,India,House,6,4,678,3064000,1983,Available,2.6,2,14,Unfurnished,Sea View
+569,Manchester,UK,Penthouse,1,1,5129,1031000,2008,Rented,3.2,0,5,Semi-Furnished,Mountain View
+570,Kuwait City,Kuwait,House,5,4,1942,1457000,2006,Sold,4.9,2,23,Unfurnished,Garden View
+571,Helsinki,Finland,Townhouse,3,2,3404,1310000,1975,Available,4.9,2,5,Furnished,Mountain View
+572,Auckland,New Zealand,Townhouse,4,3,1691,4368000,2021,Available,4.7,0,37,Semi-Furnished,City View
+573,Toulouse,France,Condo,3,2,4653,335000,1996,Rented,4.4,0,0,Unfurnished,Sea View
+574,Rio de Janeiro,Brazil,Villa,5,4,6168,3408000,2011,Available,3.0,1,18,Semi-Furnished,Mountain View
+575,Phoenix,USA,Studio,5,3,4397,3340000,2010,Available,4.5,0,16,Unfurnished,Mountain View
+576,Paris,France,Studio,4,2,4379,2916000,2019,Available,4.4,1,4,Semi-Furnished,Sea View
+577,Nairobi,Kenya,Duplex,5,4,2462,3099000,2015,Rented,4.5,1,32,Semi-Furnished,No View
+578,Chicago,USA,Studio,2,1,1547,2096000,1995,Sold,3.4,0,17,Unfurnished,Mountain View
+579,Buenos Aires,Argentina,Penthouse,1,1,2739,2890000,2008,Available,3.0,2,11,Furnished,No View
+580,Accra,Ghana,Villa,5,3,2940,3607000,2018,Available,4.2,1,6,Semi-Furnished,No View
+581,Chennai,India,Villa,1,1,4594,1704000,1993,Available,3.4,0,6,Furnished,Garden View
+582,Zurich,Switzerland,Condo,2,1,3768,4125000,2004,Available,2.8,0,30,Unfurnished,Sea View
+583,Prague,Czech Republic,Penthouse,2,2,5245,3446000,2008,Available,4.3,0,7,Furnished,Garden View
+584,Prague,Czech Republic,Villa,6,2,2868,976000,1983,Rented,3.6,0,4,Furnished,Mountain View
+585,Accra,Ghana,Townhouse,1,1,1233,3577000,1977,Sold,2.6,0,16,Furnished,City View
+586,Montreal,Canada,Apartment,1,1,5279,2661000,1988,Available,4.2,0,5,Furnished,Sea View
+587,Nairobi,Kenya,Penthouse,3,1,4451,3289000,2024,Available,3.9,0,37,Furnished,No View
+588,Sharjah,UAE,Condo,3,1,6526,59000,2009,Sold,4.8,2,30,Unfurnished,No View
+589,Frankfurt,Germany,Duplex,6,1,1831,4417000,1997,Available,3.8,1,7,Unfurnished,City View
+590,Madrid,Spain,House,5,2,4411,1651000,2023,Available,4.3,0,20,Unfurnished,City View
+591,Guangzhou,China,Studio,4,3,5978,1047000,2003,Available,5.0,1,12,Furnished,Mountain View
+592,Kuwait City,Kuwait,Penthouse,2,1,5872,3038000,2006,Available,3.8,2,5,Furnished,Garden View
+593,Seoul,South Korea,Townhouse,6,5,1183,4167000,2022,Rented,2.7,0,21,Furnished,No View
+594,Busan,South Korea,House,2,2,6290,1282000,2006,Sold,4.0,1,25,Unfurnished,Mountain View
+595,Doha,Qatar,Townhouse,4,3,1557,2068000,2024,Available,3.7,0,40,Furnished,City View
+596,Birmingham,UK,Apartment,1,1,5905,4375000,1976,Available,4.2,0,19,Semi-Furnished,No View
+597,Birmingham,UK,House,6,5,6637,3576000,2006,Available,4.2,1,32,Unfurnished,No View
+598,Bangalore,India,Apartment,1,1,1325,2048000,1999,Under Contract,3.6,0,2,Furnished,No View
+599,Riyadh,Saudi Arabia,Studio,6,2,4376,640000,2002,Sold,3.7,0,36,Semi-Furnished,Mountain View
+600,Riyadh,Saudi Arabia,Duplex,4,2,4500,1786000,1978,Available,4.9,2,22,Unfurnished,Sea View
+601,Seattle,USA,Apartment,5,1,1400,1596000,1998,Sold,2.6,2,21,Unfurnished,City View
+602,Cape Town,South Africa,Penthouse,3,2,3227,2989000,1978,Available,4.1,2,5,Semi-Furnished,City View
+603,Calgary,Canada,House,3,1,511,1494000,2009,Available,4.7,2,32,Unfurnished,Sea View
+604,Chicago,USA,Duplex,5,1,2942,2584000,1999,Available,2.7,1,6,Semi-Furnished,Garden View
+605,Bangalore,India,Duplex,5,3,1715,1376000,2014,Rented,3.0,2,4,Semi-Furnished,Garden View
+606,Toronto,Canada,Studio,1,1,5048,3629000,2000,Sold,4.9,2,37,Furnished,No View
+607,Bangalore,India,Studio,1,1,3848,1589000,1988,Available,4.6,2,19,Unfurnished,No View
+608,Singapore,Singapore,Condo,4,4,2408,2339000,2014,Sold,3.9,0,40,Semi-Furnished,No View
+609,Frankfurt,Germany,Duplex,2,2,2544,2416000,2015,Sold,4.4,1,36,Semi-Furnished,City View
+610,Vienna,Austria,Condo,3,2,1560,711000,1990,Sold,3.3,1,26,Unfurnished,City View
+611,Buenos Aires,Argentina,Condo,4,3,2701,756000,2016,Sold,3.1,0,7,Furnished,Garden View
+612,Houston,USA,Condo,3,2,4326,4461000,2010,Available,4.8,0,10,Unfurnished,Garden View
+613,Houston,USA,Studio,3,3,4861,2914000,1986,Available,4.3,0,3,Furnished,Sea View
+614,Bangkok,Thailand,Studio,1,1,3327,2972000,2017,Available,4.9,2,8,Furnished,City View
+615,Cairo,Egypt,House,5,5,6699,1163000,2008,Under Contract,3.1,0,20,Unfurnished,No View
+616,Auckland,New Zealand,Townhouse,6,6,2282,1012000,2002,Available,3.0,1,28,Unfurnished,Sea View
+617,Lagos,Nigeria,Apartment,4,3,6081,1452000,1982,Available,4.2,1,9,Unfurnished,Mountain View
+618,Helsinki,Finland,Penthouse,3,1,5637,195000,2013,Sold,4.5,0,15,Unfurnished,No View
+619,Guangzhou,China,Studio,6,6,3322,584000,2018,Under Contract,4.6,1,0,Unfurnished,Sea View
+620,Montreal,Canada,House,2,2,2073,4125000,1985,Sold,4.7,2,26,Furnished,Sea View
+621,London,UK,Duplex,4,4,3075,1924000,2020,Rented,2.8,0,16,Semi-Furnished,City View
+622,Chennai,India,Townhouse,5,5,6393,2062000,1995,Available,2.6,2,11,Semi-Furnished,Mountain View
+623,Lima,Peru,Villa,1,1,1989,1403000,2015,Sold,2.8,0,33,Semi-Furnished,Garden View
+624,Kuala Lumpur,Malaysia,Townhouse,3,2,4268,635000,2022,Available,4.0,1,18,Furnished,City View
+625,Rio de Janeiro,Brazil,Penthouse,2,2,3441,1041000,2011,Rented,4.8,2,39,Semi-Furnished,Garden View
+626,Manchester,UK,Duplex,2,2,6094,262000,1985,Sold,4.0,0,5,Unfurnished,Garden View
+627,Istanbul,Turkey,House,1,1,6685,3730000,2004,Available,3.1,0,12,Unfurnished,Sea View
+628,Casablanca,Morocco,Duplex,4,2,3883,2716000,1988,Rented,3.2,2,12,Unfurnished,Garden View
+629,Sao Paulo,Brazil,Villa,1,1,2494,2795000,1990,Rented,3.4,2,29,Furnished,City View
+630,Valencia,Spain,Villa,3,3,3606,986000,2018,Available,3.6,2,16,Furnished,City View
+631,Athens,Greece,Apartment,1,1,2273,4091000,2005,Rented,4.8,2,2,Furnished,Sea View
+632,Zurich,Switzerland,Townhouse,3,2,5848,630000,1998,Under Contract,2.6,0,16,Furnished,No View
+633,Naples,Italy,Penthouse,4,2,1084,3208000,1995,Available,3.2,1,2,Furnished,Mountain View
+634,Perth,Australia,Penthouse,4,3,2506,3740000,2014,Rented,3.8,1,10,Unfurnished,Mountain View
+635,Nice,France,Duplex,1,1,1567,1065000,1978,Available,3.2,2,29,Unfurnished,City View
+636,Naples,Italy,Apartment,4,3,6158,2204000,2010,Available,4.6,0,7,Unfurnished,City View
+637,Abu Dhabi,UAE,Studio,2,1,6493,3709000,2007,Sold,4.2,0,37,Furnished,No View
+638,Cairo,Egypt,Villa,4,1,2366,2262000,2024,Available,3.3,1,7,Unfurnished,Sea View
+639,Lagos,Nigeria,House,3,1,586,2093000,1980,Sold,3.7,2,17,Semi-Furnished,City View
+640,Delhi,India,Apartment,6,5,4061,4265000,1995,Rented,4.8,2,8,Furnished,City View
+641,Lima,Peru,Studio,3,1,6443,2480000,1979,Sold,2.7,1,11,Furnished,Mountain View
+642,Manchester,UK,Apartment,2,1,3532,1835000,2024,Sold,4.9,0,7,Unfurnished,Mountain View
+643,Johannesburg,South Africa,Studio,6,5,1425,3008000,1997,Under Contract,3.8,1,28,Unfurnished,Mountain View
+644,Brisbane,Australia,Townhouse,1,1,6993,2778000,1998,Available,3.6,0,32,Unfurnished,Mountain View
+645,Kuwait City,Kuwait,Condo,6,6,6196,4191000,1984,Sold,4.1,0,18,Unfurnished,Mountain View
+646,London,UK,Duplex,3,1,1396,4067000,2018,Under Contract,3.8,1,36,Furnished,No View
+647,Denver,USA,Apartment,5,1,4533,1882000,2002,Available,4.3,1,22,Unfurnished,No View
+648,London,UK,Apartment,1,1,1820,3799000,1986,Available,3.5,2,19,Unfurnished,No View
+649,Brussels,Belgium,Duplex,6,4,5460,1562000,1991,Rented,4.5,0,11,Furnished,No View
+650,Melbourne,Australia,House,4,1,397,560000,2000,Available,3.7,2,25,Semi-Furnished,No View
+651,Brussels,Belgium,Duplex,3,3,5402,3120000,1998,Rented,4.2,1,5,Furnished,Garden View
+652,Los Angeles,USA,Condo,1,1,6051,3871000,1987,Available,4.1,2,15,Unfurnished,No View
+653,Cologne,Germany,House,3,2,1563,1922000,2005,Available,4.8,2,28,Unfurnished,Mountain View
+654,Chicago,USA,Duplex,5,2,1999,2580000,1993,Under Contract,2.6,0,6,Semi-Furnished,Mountain View
+655,Rio de Janeiro,Brazil,Duplex,6,5,5231,2512000,2021,Available,3.7,1,32,Semi-Furnished,No View
+656,Kuwait City,Kuwait,Duplex,2,1,4677,1922000,1976,Available,2.7,2,26,Unfurnished,City View
+657,Naples,Italy,Penthouse,4,4,520,1325000,1985,Available,3.4,0,32,Furnished,No View
+658,Warsaw,Poland,Penthouse,5,4,1424,3265000,1993,Available,3.5,2,23,Unfurnished,Garden View
+659,Manila,Philippines,Condo,3,3,6487,3015000,1980,Available,3.0,2,31,Furnished,Mountain View
+660,Naples,Italy,Studio,2,1,4911,4497000,1978,Available,3.2,2,10,Furnished,No View
+661,Miami,USA,House,3,2,1283,1051000,2014,Sold,3.7,1,22,Furnished,No View
+662,Brisbane,Australia,Villa,6,5,5300,504000,2017,Available,4.9,1,7,Furnished,No View
+663,Jakarta,Indonesia,House,5,1,4505,785000,1981,Available,3.0,1,10,Semi-Furnished,Sea View
+664,Bucharest,Romania,Duplex,5,4,6351,728000,1981,Available,4.5,0,12,Unfurnished,Mountain View
+665,New York,USA,Condo,4,3,2699,804000,2007,Available,4.3,1,23,Semi-Furnished,Garden View
+666,Nice,France,Townhouse,2,1,6918,1884000,2002,Available,3.6,2,23,Furnished,Mountain View
+667,Toulouse,France,Apartment,6,5,920,1549000,1980,Available,4.4,1,3,Unfurnished,City View
+668,Riyadh,Saudi Arabia,Villa,5,1,5524,3604000,2020,Under Contract,4.9,1,25,Semi-Furnished,No View
+669,Montreal,Canada,Penthouse,3,1,2641,2762000,2008,Available,3.5,2,13,Semi-Furnished,No View
+670,Manila,Philippines,Duplex,6,3,7000,1844000,2016,Available,3.3,0,34,Unfurnished,Mountain View
+671,Brussels,Belgium,Villa,5,5,2675,454000,1988,Sold,3.8,2,10,Furnished,City View
+672,Copenhagen,Denmark,Studio,2,2,6301,4442000,2002,Available,2.6,1,16,Semi-Furnished,No View
+673,Chennai,India,House,1,1,4026,2593000,1994,Available,3.3,0,37,Semi-Furnished,No View
+674,Kuala Lumpur,Malaysia,Condo,3,2,2680,3540000,2017,Sold,4.2,2,24,Semi-Furnished,Garden View
+675,Leeds,UK,Penthouse,5,5,1927,1651000,2024,Available,4.3,1,5,Furnished,City View
+676,Cape Town,South Africa,Villa,4,2,4004,1687000,1979,Sold,4.0,2,25,Unfurnished,No View
+677,Naples,Italy,Townhouse,4,4,6344,3714000,2001,Available,2.8,2,29,Furnished,No View
+678,Stockholm,Sweden,House,6,2,4080,185000,2005,Available,3.9,0,38,Unfurnished,City View
+679,Paris,France,Penthouse,5,3,679,724000,2008,Available,5.0,1,18,Unfurnished,City View
+680,Toulouse,France,Villa,5,4,748,4005000,1994,Available,4.5,1,0,Furnished,No View
+681,Hyderabad,India,House,1,1,4291,1421000,2011,Available,3.3,1,30,Semi-Furnished,No View
+682,Lyon,France,Villa,5,4,6589,3016000,2003,Available,4.3,0,39,Semi-Furnished,No View
+683,Sao Paulo,Brazil,Townhouse,2,2,3127,244000,2009,Sold,3.6,1,5,Furnished,City View
+684,Cairo,Egypt,Studio,5,1,5624,420000,2010,Rented,3.9,0,36,Semi-Furnished,Garden View
+685,Accra,Ghana,Duplex,5,1,1335,4215000,2017,Available,2.5,0,15,Semi-Furnished,No View
+686,Amsterdam,Netherlands,House,5,5,2974,2666000,2000,Available,4.8,1,27,Furnished,Mountain View
+687,Houston,USA,Penthouse,4,3,1095,4410000,1982,Sold,3.2,0,16,Furnished,Garden View
+688,Calgary,Canada,Townhouse,6,2,832,4327000,2014,Available,4.3,1,24,Furnished,Sea View
+689,Toulouse,France,Townhouse,3,2,3426,271000,1982,Available,4.0,0,31,Semi-Furnished,No View
+690,Guangzhou,China,House,3,1,2957,2507000,2004,Available,2.6,2,14,Furnished,Sea View
+691,Lisbon,Portugal,House,2,1,2845,1854000,2011,Available,4.1,0,9,Unfurnished,No View
+692,Munich,Germany,Condo,5,4,4897,226000,2003,Under Contract,4.9,2,18,Semi-Furnished,Garden View
+693,New York,USA,Apartment,4,3,5247,3784000,1991,Available,3.4,2,13,Semi-Furnished,No View
+694,Toronto,Canada,Apartment,2,1,2812,1803000,1980,Available,2.8,2,17,Unfurnished,Garden View
+695,Jakarta,Indonesia,Penthouse,6,3,5553,4409000,1991,Sold,3.2,2,20,Unfurnished,Garden View
+696,Barcelona,Spain,Penthouse,1,1,5645,2755000,1975,Available,2.5,0,26,Semi-Furnished,Mountain View
+697,Seoul,South Korea,House,6,6,985,178000,2009,Under Contract,4.2,2,7,Unfurnished,Mountain View
+698,Kuala Lumpur,Malaysia,Penthouse,4,2,6641,4428000,2019,Available,3.4,0,28,Furnished,Garden View
+699,Casablanca,Morocco,Apartment,3,3,6159,894000,1997,Under Contract,4.1,2,14,Furnished,Mountain View
+700,Shanghai,China,Apartment,3,2,6117,2743000,2020,Available,5.0,2,25,Furnished,Sea View
+701,Istanbul,Turkey,Duplex,2,1,5755,2563000,2022,Sold,3.9,0,37,Furnished,City View
+702,Lyon,France,Studio,5,2,4635,3529000,2021,Available,4.2,2,34,Semi-Furnished,Sea View
+703,Warsaw,Poland,Duplex,1,1,5600,4246000,2018,Available,4.8,1,26,Unfurnished,City View
+704,Warsaw,Poland,Duplex,4,3,4587,234000,2023,Sold,2.6,1,34,Unfurnished,Sea View
+705,New York,USA,Townhouse,2,2,1020,3642000,2011,Rented,3.1,2,27,Furnished,Garden View
+706,Dubai,UAE,Villa,3,2,864,2829000,2015,Available,3.6,0,37,Semi-Furnished,Sea View
+707,Sydney,Australia,Condo,1,1,2302,3753000,1996,Under Contract,3.8,0,4,Semi-Furnished,No View
+708,Amsterdam,Netherlands,House,6,4,5092,421000,1982,Available,2.6,1,4,Furnished,City View
+709,Amsterdam,Netherlands,Apartment,3,3,5479,333000,2002,Sold,3.9,1,24,Unfurnished,City View
+710,Manila,Philippines,Townhouse,2,1,4064,2110000,1999,Available,4.1,0,21,Semi-Furnished,City View
+711,Barcelona,Spain,Penthouse,5,2,1234,95000,1981,Sold,4.0,0,36,Furnished,No View
+712,Sydney,Australia,Penthouse,4,4,6286,2023000,2014,Available,4.5,0,8,Unfurnished,No View
+713,Johannesburg,South Africa,Penthouse,3,3,4783,689000,2024,Available,4.0,1,23,Furnished,No View
+714,Lagos,Nigeria,Villa,1,1,4504,3870000,2010,Available,3.0,0,40,Furnished,City View
+715,Bangalore,India,Condo,6,4,6041,4419000,2019,Sold,3.3,2,36,Unfurnished,No View
+716,Montreal,Canada,Townhouse,3,1,1208,3947000,2004,Rented,3.7,0,40,Furnished,Garden View
+717,Madrid,Spain,Condo,2,2,6367,4289000,2024,Available,4.4,0,25,Furnished,City View
+718,Shanghai,China,Apartment,1,1,595,554000,2010,Available,3.0,2,23,Furnished,City View
+719,Dubai,UAE,Condo,3,1,2143,3246000,1991,Available,3.9,0,12,Furnished,Garden View
+720,Melbourne,Australia,House,1,1,3454,3552000,2016,Available,4.8,1,29,Furnished,Sea View
+721,Beijing,China,Villa,5,5,3903,332000,2020,Available,4.8,0,12,Semi-Furnished,Mountain View
+722,Prague,Czech Republic,Penthouse,3,3,3868,1131000,2015,Available,4.0,0,34,Unfurnished,Garden View
+723,Mumbai,India,Condo,1,1,1385,4359000,2007,Under Contract,3.0,0,30,Semi-Furnished,No View
+724,Boston,USA,Villa,5,4,6504,3390000,2016,Available,3.8,0,20,Semi-Furnished,Sea View
+725,Stockholm,Sweden,Duplex,6,4,4231,2632000,1992,Sold,4.5,2,2,Furnished,Garden View
+726,Dubai,UAE,Duplex,2,2,2140,1936000,1994,Available,2.9,1,16,Semi-Furnished,City View
+727,Marseille,France,House,3,2,4600,1067000,1997,Available,3.8,1,27,Unfurnished,Mountain View
+728,Johannesburg,South Africa,Townhouse,3,2,2947,1745000,1992,Available,3.1,2,4,Unfurnished,City View
+729,Vancouver,Canada,House,3,1,1156,358000,1982,Available,3.0,0,21,Unfurnished,Sea View
+730,Casablanca,Morocco,Studio,2,1,6513,3340000,2020,Rented,2.5,1,18,Unfurnished,Mountain View
+731,Busan,South Korea,Apartment,4,2,3606,1052000,1989,Sold,3.7,2,37,Semi-Furnished,Mountain View
+732,Brussels,Belgium,Duplex,3,1,2914,1952000,1987,Rented,3.5,1,28,Semi-Furnished,City View
+733,Beijing,China,Villa,5,2,2853,83000,2022,Under Contract,4.6,1,14,Unfurnished,Mountain View
+734,Warsaw,Poland,Townhouse,6,5,2804,2658000,1995,Sold,2.6,0,9,Unfurnished,No View
+735,Mexico City,Mexico,Townhouse,4,2,3550,2424000,1979,Available,2.8,2,28,Semi-Furnished,Sea View
+736,Manchester,UK,Villa,1,1,612,2731000,2019,Available,3.0,1,18,Furnished,Garden View
+737,Vancouver,Canada,House,4,1,3369,89000,2008,Available,4.8,1,10,Furnished,Garden View
+738,Oslo,Norway,Townhouse,4,1,3536,619000,1988,Available,3.6,2,30,Furnished,No View
+739,Cairo,Egypt,Studio,5,2,4466,3094000,2020,Available,2.5,0,28,Furnished,Mountain View
+740,Bangkok,Thailand,Condo,5,3,5013,2093000,2006,Sold,4.3,1,29,Unfurnished,Sea View
+741,Seoul,South Korea,Villa,4,2,1821,3310000,2014,Available,4.8,0,36,Furnished,Mountain View
+742,Budapest,Hungary,Apartment,2,1,2592,2438000,2015,Sold,2.7,2,13,Unfurnished,Mountain View
+743,Lisbon,Portugal,House,3,1,6538,2290000,1981,Sold,3.5,0,16,Furnished,No View
+744,Phoenix,USA,Duplex,1,1,5583,3053000,2019,Available,3.4,1,12,Unfurnished,City View
+745,Los Angeles,USA,Studio,1,1,3029,3379000,2017,Available,2.7,2,15,Semi-Furnished,Mountain View
+746,Marseille,France,Duplex,3,1,1747,2747000,1976,Available,2.8,2,25,Furnished,City View
+747,Doha,Qatar,Apartment,6,3,1607,1637000,2003,Available,2.6,2,34,Furnished,Mountain View
+748,Budapest,Hungary,Apartment,6,5,5601,3235000,2017,Under Contract,3.5,1,28,Furnished,No View
+749,New York,USA,Apartment,4,2,2395,4093000,1998,Available,2.5,0,0,Unfurnished,Garden View
+750,Warsaw,Poland,House,2,1,6878,789000,2017,Available,3.5,0,20,Unfurnished,No View
+751,Mexico City,Mexico,Condo,5,2,4787,4228000,2000,Available,3.0,1,20,Furnished,City View
+752,Busan,South Korea,Penthouse,1,1,2092,1022000,2004,Sold,3.2,2,23,Furnished,City View
+753,Sharjah,UAE,Townhouse,3,3,4442,3218000,1981,Sold,4.8,2,10,Unfurnished,City View
+754,Kuala Lumpur,Malaysia,Penthouse,6,6,3533,4164000,2018,Sold,2.8,0,40,Semi-Furnished,Sea View
+755,Doha,Qatar,Duplex,1,1,494,4108000,2013,Available,3.8,2,14,Semi-Furnished,No View
+756,Bucharest,Romania,Apartment,2,1,5399,4040000,2023,Available,4.3,0,39,Furnished,City View
+757,Marseille,France,Penthouse,4,3,2004,1716000,1984,Sold,3.1,2,38,Unfurnished,Sea View
+758,Marseille,France,Studio,3,3,6796,217000,2023,Sold,3.5,1,1,Furnished,Sea View
+759,Bangalore,India,Condo,2,1,5797,3614000,1990,Sold,3.1,1,33,Unfurnished,Garden View
+760,Amsterdam,Netherlands,Apartment,1,1,923,272000,1987,Rented,4.8,0,5,Furnished,No View
+761,Lisbon,Portugal,Condo,2,1,3841,2123000,2021,Available,3.0,1,11,Semi-Furnished,Garden View
+762,Montreal,Canada,Studio,5,4,5556,1252000,1987,Sold,2.7,1,25,Unfurnished,Garden View
+763,Valencia,Spain,Duplex,4,4,6578,3695000,1984,Sold,2.5,1,27,Furnished,Sea View
+764,Kuala Lumpur,Malaysia,Villa,5,2,2457,2108000,1999,Available,3.4,2,30,Furnished,Sea View
+765,Marseille,France,Duplex,2,1,1903,97000,1975,Sold,4.3,1,25,Unfurnished,Mountain View
+766,Casablanca,Morocco,Penthouse,4,4,2871,4444000,2016,Available,4.7,0,24,Semi-Furnished,Garden View
+767,Cologne,Germany,Townhouse,3,3,3205,3203000,2007,Sold,3.4,0,24,Unfurnished,Garden View
+768,Yokohama,Japan,Duplex,1,1,5518,3057000,2020,Sold,4.1,1,38,Unfurnished,Garden View
+769,Sydney,Australia,Condo,5,5,5778,95000,1985,Sold,4.1,1,25,Semi-Furnished,No View
+770,London,UK,Condo,4,2,3846,3126000,1991,Sold,3.8,1,37,Unfurnished,Mountain View
+771,Accra,Ghana,House,1,1,1519,3379000,1992,Rented,3.5,1,0,Furnished,Mountain View
+772,New York,USA,House,1,1,4650,2959000,2001,Sold,2.9,1,11,Semi-Furnished,Garden View
+773,Dubai,UAE,Duplex,2,1,4041,3672000,2011,Available,2.6,0,12,Unfurnished,Mountain View
+774,Amsterdam,Netherlands,House,6,2,1003,422000,1993,Available,2.7,0,37,Furnished,Mountain View
+775,Milan,Italy,House,1,1,2529,4300000,2023,Sold,4.5,0,6,Furnished,No View
+776,New York,USA,Townhouse,5,5,6587,4197000,1992,Available,3.3,1,21,Unfurnished,Sea View
+777,Singapore,Singapore,Condo,3,3,3614,2764000,1999,Rented,4.7,0,0,Unfurnished,Mountain View
+778,Brussels,Belgium,Villa,1,1,4696,4282000,1992,Sold,3.1,1,39,Semi-Furnished,Mountain View
+779,Geneva,Switzerland,Townhouse,6,2,375,4311000,2015,Under Contract,2.5,1,2,Semi-Furnished,Sea View
+780,Kuwait City,Kuwait,Duplex,2,2,3628,2772000,2022,Available,3.6,1,6,Semi-Furnished,Mountain View
+781,Vancouver,Canada,Condo,6,2,4610,3540000,2011,Sold,2.6,1,5,Unfurnished,No View
+782,Madrid,Spain,Villa,4,1,4299,2451000,2017,Available,2.9,2,5,Furnished,Mountain View
+783,Helsinki,Finland,Apartment,2,2,3491,1290000,2024,Sold,4.2,2,7,Semi-Furnished,Garden View
+784,Oslo,Norway,Duplex,1,1,2183,3458000,2011,Sold,4.1,1,24,Semi-Furnished,No View
+785,Johannesburg,South Africa,Condo,2,2,1297,431000,1993,Available,4.4,0,7,Semi-Furnished,Sea View
+786,Lyon,France,Penthouse,4,1,2896,2672000,1978,Available,3.5,1,20,Unfurnished,Garden View
+787,Vienna,Austria,Condo,1,1,425,3842000,2009,Available,4.5,1,14,Unfurnished,Mountain View
+788,Toulouse,France,Studio,2,1,5256,1418000,1995,Rented,2.8,2,36,Unfurnished,Garden View
+789,Naples,Italy,Studio,6,4,831,721000,1996,Sold,4.6,0,3,Furnished,Mountain View
+790,Dublin,Ireland,Townhouse,3,3,1654,2484000,1976,Available,4.2,1,25,Unfurnished,City View
+791,Stockholm,Sweden,Studio,3,3,1948,3859000,2019,Available,2.8,2,3,Semi-Furnished,Sea View
+792,Barcelona,Spain,Villa,5,2,3969,2192000,2019,Under Contract,3.0,2,12,Semi-Furnished,City View
+793,Shanghai,China,House,6,2,3434,3070000,2002,Available,2.6,1,30,Furnished,City View
+794,Paris,France,Penthouse,5,4,1567,3263000,2015,Available,2.8,1,31,Unfurnished,No View
+795,Hamburg,Germany,Townhouse,6,6,5744,3509000,1980,Under Contract,4.1,1,40,Semi-Furnished,Mountain View
+796,Beijing,China,Apartment,1,1,1026,2222000,1982,Sold,3.8,0,37,Semi-Furnished,No View
+797,Rome,Italy,Studio,6,6,1124,848000,2012,Available,4.1,1,19,Semi-Furnished,Garden View
+798,Birmingham,UK,Penthouse,1,1,3670,128000,2019,Sold,3.8,2,31,Furnished,No View
+799,Nairobi,Kenya,House,2,1,1830,3141000,2013,Available,3.6,1,7,Furnished,Garden View
+800,Cairo,Egypt,Condo,6,2,1069,1185000,2010,Sold,2.7,0,32,Unfurnished,Sea View
+801,Copenhagen,Denmark,Villa,4,1,2384,246000,1994,Rented,4.8,1,34,Unfurnished,Garden View
+802,Cairo,Egypt,Duplex,6,3,4631,2744000,1997,Sold,4.2,2,2,Furnished,City View
+803,Cologne,Germany,Villa,3,1,1449,2502000,2013,Sold,3.2,2,39,Unfurnished,City View
+804,Lisbon,Portugal,Studio,3,2,5672,1824000,1985,Available,3.1,1,9,Semi-Furnished,Garden View
+805,Denver,USA,Studio,6,6,5638,3226000,1987,Sold,4.1,2,38,Furnished,Mountain View
+806,Nice,France,Penthouse,4,4,562,1144000,2013,Available,3.8,2,35,Unfurnished,City View
+807,Delhi,India,House,3,2,6723,693000,1992,Sold,3.2,0,24,Furnished,Mountain View
+808,Leeds,UK,House,2,2,5173,466000,2006,Available,3.9,1,35,Unfurnished,No View
+809,Birmingham,UK,Apartment,2,2,6509,846000,1999,Under Contract,4.2,2,35,Semi-Furnished,Mountain View
+810,Rome,Italy,Villa,3,1,5975,3221000,2007,Sold,2.9,2,17,Furnished,Sea View
+811,Bucharest,Romania,Condo,6,5,3776,2082000,2020,Available,3.4,1,32,Unfurnished,Sea View
+812,Cape Town,South Africa,Condo,3,3,1062,1853000,1994,Available,2.7,0,4,Semi-Furnished,Garden View
+813,Manchester,UK,Villa,5,1,1042,1315000,2022,Rented,4.5,0,27,Semi-Furnished,No View
+814,Dublin,Ireland,Villa,4,4,4568,4491000,2018,Under Contract,4.2,1,0,Semi-Furnished,Garden View
+815,Casablanca,Morocco,Apartment,6,4,6105,3384000,2009,Available,4.3,2,38,Furnished,No View
+816,Rotterdam,Netherlands,Villa,6,5,2193,375000,1986,Under Contract,3.8,0,27,Unfurnished,Mountain View
+817,Munich,Germany,Penthouse,1,1,5912,3749000,1990,Under Contract,4.6,1,19,Unfurnished,Sea View
+818,Melbourne,Australia,Condo,1,1,2131,4184000,1994,Rented,3.8,0,29,Semi-Furnished,Mountain View
+819,Seattle,USA,Penthouse,1,1,3041,1618000,1994,Available,4.7,0,25,Unfurnished,City View
+820,Birmingham,UK,Townhouse,4,2,1044,2334000,2008,Available,2.8,1,0,Furnished,Sea View
+821,Tokyo,Japan,Duplex,4,3,2801,1950000,1998,Available,4.5,0,28,Semi-Furnished,Mountain View
+822,Berlin,Germany,Villa,3,3,3905,1642000,1975,Under Contract,3.0,0,18,Furnished,Garden View
+823,Seoul,South Korea,Townhouse,6,3,608,3011000,1985,Rented,4.9,1,7,Unfurnished,Mountain View
+824,Lisbon,Portugal,Duplex,6,6,1393,3390000,1995,Sold,3.5,2,24,Furnished,City View
+825,Leeds,UK,Apartment,2,1,3169,101000,2007,Sold,2.6,1,27,Semi-Furnished,City View
+826,Johannesburg,South Africa,Duplex,3,2,4330,3434000,1980,Available,2.9,2,11,Furnished,Sea View
+827,Glasgow,UK,Studio,6,2,5808,925000,2002,Sold,4.5,2,32,Semi-Furnished,Garden View
+828,Cologne,Germany,Villa,2,1,1433,211000,2000,Rented,4.8,1,1,Semi-Furnished,Garden View
+829,Manchester,UK,Apartment,4,4,4650,3163000,1994,Rented,3.1,1,30,Furnished,No View
+830,Cape Town,South Africa,Apartment,3,1,2555,1291000,1998,Available,3.5,1,3,Furnished,City View
+831,New York,USA,Apartment,6,6,2984,1313000,1988,Available,4.0,1,11,Unfurnished,Mountain View
+832,Shanghai,China,Penthouse,3,1,1143,101000,2017,Sold,4.7,1,23,Semi-Furnished,Sea View
+833,Casablanca,Morocco,Penthouse,2,2,2070,1753000,2012,Under Contract,2.8,2,38,Furnished,City View
+834,Lagos,Nigeria,Condo,2,2,1158,4241000,1979,Sold,3.3,1,12,Semi-Furnished,Garden View
+835,Phoenix,USA,Villa,2,2,4859,1166000,2020,Under Contract,4.6,2,22,Unfurnished,Mountain View
+836,Mexico City,Mexico,House,4,1,4305,2376000,2001,Rented,4.5,0,38,Unfurnished,Garden View
+837,Vancouver,Canada,Apartment,5,1,6857,888000,2019,Under Contract,3.7,2,32,Furnished,Garden View
+838,Amsterdam,Netherlands,Townhouse,5,4,3633,1251000,2013,Available,2.9,0,37,Semi-Furnished,City View
+839,Geneva,Switzerland,Duplex,5,5,2470,3842000,1994,Available,3.2,0,10,Furnished,City View
+840,Oslo,Norway,Condo,3,1,5589,4242000,1984,Available,2.8,0,15,Furnished,No View
+841,Glasgow,UK,Apartment,6,3,5532,4376000,2013,Available,4.9,2,16,Semi-Furnished,Garden View
+842,Sao Paulo,Brazil,Studio,3,1,5477,3715000,1975,Available,4.9,0,16,Furnished,No View
+843,Riyadh,Saudi Arabia,House,6,6,5987,4258000,1999,Available,4.1,2,35,Furnished,Mountain View
+844,Tokyo,Japan,Penthouse,3,1,5114,3642000,2015,Sold,2.9,0,27,Unfurnished,Garden View
+845,Rome,Italy,House,4,2,4113,3678000,1986,Available,3.9,2,11,Semi-Furnished,Sea View
+846,Chicago,USA,Studio,2,1,3579,2751000,2018,Available,2.7,0,29,Semi-Furnished,Mountain View
+847,Birmingham,UK,Villa,6,1,5292,1725000,1981,Available,4.6,2,2,Furnished,Garden View
+848,London,UK,Studio,2,1,6841,4311000,1975,Available,4.3,1,5,Furnished,Garden View
+849,Rome,Italy,Duplex,2,2,3067,729000,2005,Available,4.2,2,34,Furnished,City View
+850,Phoenix,USA,House,5,3,1190,3994000,2007,Available,2.5,0,1,Furnished,Mountain View
+851,Guangzhou,China,Villa,3,3,2699,4151000,1989,Sold,4.2,2,7,Unfurnished,Garden View
+852,Glasgow,UK,Condo,1,1,3277,2786000,1979,Available,4.8,0,2,Semi-Furnished,Garden View
+853,Hamburg,Germany,Townhouse,5,3,5262,3070000,1986,Available,4.2,1,39,Unfurnished,Sea View
+854,Leeds,UK,Studio,4,3,2524,3602000,2020,Sold,4.7,0,9,Unfurnished,Garden View
+855,Guangzhou,China,Duplex,6,4,901,2617000,1982,Rented,3.2,0,20,Furnished,Garden View
+856,Guangzhou,China,Penthouse,3,2,3822,3133000,2005,Available,4.5,1,8,Semi-Furnished,Garden View
+857,Guangzhou,China,Townhouse,5,4,4763,2237000,2009,Sold,3.1,0,37,Semi-Furnished,Mountain View
+858,Stockholm,Sweden,Condo,6,1,2276,53000,1998,Rented,2.5,2,30,Furnished,City View
+859,Seattle,USA,Penthouse,3,1,2764,683000,2004,Under Contract,4.9,1,15,Furnished,Garden View
+860,Seattle,USA,Villa,1,1,3442,158000,2021,Rented,3.4,2,6,Semi-Furnished,No View
+861,Denver,USA,Duplex,5,2,597,1669000,1984,Available,2.7,2,26,Furnished,Garden View
+862,Valencia,Spain,Villa,6,5,6072,2137000,1994,Sold,3.6,2,0,Unfurnished,City View
+863,Nice,France,Apartment,6,1,5299,814000,2023,Available,3.5,1,29,Semi-Furnished,Sea View
+864,Cairo,Egypt,Studio,6,2,3820,1252000,1985,Available,3.4,0,13,Unfurnished,No View
+865,Seattle,USA,Condo,4,2,6461,2739000,2010,Available,4.2,1,20,Semi-Furnished,Mountain View
+866,Shenzhen,China,Villa,1,1,5647,908000,2002,Available,2.7,2,21,Furnished,Garden View
+867,Toronto,Canada,Villa,5,1,885,2703000,1988,Sold,3.3,2,12,Semi-Furnished,City View
+868,Kyoto,Japan,Studio,1,1,4968,244000,2005,Available,4.9,0,22,Unfurnished,Mountain View
+869,Zurich,Switzerland,Condo,3,2,6294,4383000,1997,Sold,2.7,1,32,Furnished,No View
+870,Nice,France,Apartment,5,4,4257,3915000,2012,Available,2.9,2,29,Furnished,City View
+871,Helsinki,Finland,Condo,2,1,6648,758000,2020,Rented,3.8,2,38,Semi-Furnished,No View
+872,Bangalore,India,Duplex,2,2,2732,2821000,1998,Rented,2.6,2,24,Furnished,Garden View
+873,Jakarta,Indonesia,House,2,2,1147,676000,1975,Under Contract,3.9,0,31,Furnished,Mountain View
+874,Singapore,Singapore,Villa,3,1,908,2611000,1992,Available,2.7,2,29,Unfurnished,Mountain View
+875,Sydney,Australia,Duplex,6,2,1365,2218000,2011,Available,3.2,1,39,Semi-Furnished,Garden View
+876,Amsterdam,Netherlands,Penthouse,5,5,2919,412000,1998,Available,3.6,2,2,Semi-Furnished,City View
+877,Auckland,New Zealand,Condo,6,5,415,3845000,1984,Available,2.9,1,4,Furnished,Mountain View
+878,Madrid,Spain,House,3,2,4187,2427000,2016,Under Contract,2.8,0,6,Unfurnished,Mountain View
+879,Dubai,UAE,Townhouse,3,1,2949,4484000,1996,Available,4.3,1,7,Unfurnished,Mountain View
+880,Miami,USA,Villa,4,2,5594,1468000,1988,Available,4.0,1,3,Unfurnished,Mountain View
+881,Valencia,Spain,Condo,1,1,537,3089000,2023,Available,4.1,0,9,Furnished,Sea View
+882,Busan,South Korea,House,3,3,4048,2381000,2001,Sold,3.1,0,5,Unfurnished,Sea View
+883,Accra,Ghana,Studio,2,1,3211,2188000,2001,Sold,4.5,2,27,Unfurnished,No View
+884,Guangzhou,China,Apartment,5,5,1976,3263000,1979,Sold,2.9,2,20,Furnished,Garden View
+885,Barcelona,Spain,Villa,4,3,1280,1852000,2018,Sold,2.5,1,8,Semi-Furnished,Mountain View
+886,Buenos Aires,Argentina,House,1,1,6458,1914000,1987,Sold,2.9,1,13,Unfurnished,Garden View
+887,Cologne,Germany,Apartment,3,2,482,4039000,1994,Sold,4.7,2,31,Semi-Furnished,Mountain View
+888,Sao Paulo,Brazil,Townhouse,3,2,4793,2373000,2002,Sold,2.8,0,29,Unfurnished,Sea View
+889,Hamburg,Germany,Villa,5,4,3475,3809000,1993,Sold,3.6,1,39,Furnished,City View
+890,Leeds,UK,House,6,1,5398,502000,2001,Sold,4.1,2,6,Semi-Furnished,Mountain View
+891,Zurich,Switzerland,Apartment,6,3,3795,1034000,1988,Available,3.5,0,30,Furnished,Sea View
+892,Madrid,Spain,Townhouse,6,6,6777,1805000,2022,Rented,4.5,2,18,Unfurnished,Sea View
+893,Calgary,Canada,Townhouse,6,2,384,186000,2001,Available,4.5,2,38,Unfurnished,Sea View
+894,Munich,Germany,Townhouse,2,2,1928,2914000,2014,Under Contract,4.5,2,27,Furnished,Mountain View
+895,Dublin,Ireland,Villa,4,3,4587,1991000,1985,Available,4.5,2,7,Semi-Furnished,No View
+896,Seoul,South Korea,Studio,5,2,2991,456000,1988,Available,2.5,2,9,Furnished,No View
+897,Bucharest,Romania,House,5,4,557,3314000,2022,Rented,4.1,1,11,Furnished,Garden View
+898,Montreal,Canada,Condo,5,2,6299,3640000,2024,Available,3.2,0,17,Furnished,Garden View
+899,Mexico City,Mexico,Apartment,6,5,1197,2088000,1982,Sold,2.8,1,16,Furnished,City View
+900,Denver,USA,Duplex,3,1,3551,2230000,1981,Available,2.7,2,4,Furnished,Mountain View
+901,Shenzhen,China,Penthouse,6,4,6973,842000,1985,Available,2.9,2,40,Semi-Furnished,City View
+902,Paris,France,Penthouse,3,2,5379,2477000,2013,Available,4.4,0,12,Semi-Furnished,City View
+903,Oslo,Norway,Apartment,5,5,6583,1005000,1984,Available,4.7,0,20,Furnished,Garden View
+904,London,UK,Villa,3,2,4295,4291000,1987,Available,3.9,1,29,Semi-Furnished,Mountain View
+905,Johannesburg,South Africa,Townhouse,2,2,1766,3104000,1987,Under Contract,3.2,1,6,Semi-Furnished,No View
+906,Calgary,Canada,Villa,2,2,3900,1930000,2003,Sold,4.5,2,6,Semi-Furnished,Mountain View
+907,Cape Town,South Africa,Condo,5,3,3413,3694000,2015,Available,4.7,2,16,Semi-Furnished,Mountain View
+908,Vancouver,Canada,Penthouse,4,1,1289,3648000,1986,Available,3.0,0,4,Furnished,Sea View
+909,Beijing,China,Villa,3,1,428,3110000,1995,Sold,3.0,2,20,Furnished,No View
+910,Boston,USA,Townhouse,3,3,2088,1010000,2008,Sold,4.3,2,4,Semi-Furnished,Mountain View
+911,Warsaw,Poland,Townhouse,3,2,1973,261000,1987,Available,2.6,1,26,Furnished,City View
+912,Rotterdam,Netherlands,Villa,5,3,5192,1094000,1999,Available,2.5,2,0,Unfurnished,Sea View
+913,Lyon,France,Townhouse,1,1,3113,113000,2016,Available,4.6,1,19,Unfurnished,Sea View
+914,Accra,Ghana,Penthouse,4,1,4908,1437000,2024,Sold,3.5,2,29,Unfurnished,City View
+915,Beijing,China,House,1,1,741,659000,1975,Rented,4.7,2,27,Furnished,Garden View
+916,Manchester,UK,Condo,6,3,4753,4206000,1975,Under Contract,3.1,0,7,Furnished,Sea View
+917,Denver,USA,Studio,3,3,5369,1244000,1999,Available,2.8,1,7,Furnished,Sea View
+918,Toulouse,France,Townhouse,6,4,5824,2367000,1982,Available,3.7,1,17,Unfurnished,Mountain View
+919,Tokyo,Japan,House,3,2,6177,1614000,1980,Under Contract,3.1,2,13,Semi-Furnished,City View
+920,Denver,USA,Duplex,1,1,457,1004000,2017,Under Contract,3.0,0,21,Furnished,No View
+921,Stockholm,Sweden,Penthouse,3,3,4069,727000,2016,Sold,4.8,0,23,Unfurnished,Mountain View
+922,Manila,Philippines,Condo,4,2,912,1927000,1992,Sold,4.9,2,6,Furnished,Mountain View
+923,Leeds,UK,House,2,1,4125,1230000,1986,Available,3.8,1,16,Furnished,No View
+924,London,UK,Penthouse,4,2,1583,2280000,2000,Sold,2.6,1,23,Furnished,City View
+925,Bogota,Colombia,Townhouse,6,4,1938,885000,1993,Available,3.2,2,31,Semi-Furnished,Mountain View
+926,Leeds,UK,Apartment,6,2,1259,554000,1989,Under Contract,3.9,0,4,Semi-Furnished,City View
+927,Perth,Australia,Condo,5,4,3560,492000,2000,Sold,4.7,1,31,Furnished,Garden View
+928,Abu Dhabi,UAE,Penthouse,6,3,6132,1324000,2013,Available,3.0,2,39,Unfurnished,Sea View
+929,Prague,Czech Republic,Condo,2,2,5932,783000,1979,Available,3.6,0,30,Unfurnished,Sea View
+930,Chicago,USA,Villa,3,1,1748,3431000,2018,Available,3.4,1,37,Furnished,Mountain View
+931,Yokohama,Japan,Duplex,1,1,492,3073000,2011,Available,3.1,2,10,Furnished,City View
+932,Birmingham,UK,Studio,6,3,4057,3317000,2006,Rented,3.1,1,16,Unfurnished,Mountain View
+933,Los Angeles,USA,Penthouse,3,3,3083,3494000,2008,Under Contract,4.8,2,30,Furnished,Sea View
+934,Warsaw,Poland,Apartment,2,2,2154,4474000,2017,Available,2.6,2,27,Unfurnished,Garden View
+935,Casablanca,Morocco,House,2,2,5582,4346000,1981,Under Contract,4.2,1,33,Furnished,Sea View
+936,Kuwait City,Kuwait,Penthouse,3,2,5176,4256000,2001,Available,3.0,2,33,Semi-Furnished,Sea View
+937,Jakarta,Indonesia,House,4,4,4992,1326000,1997,Rented,3.7,2,9,Unfurnished,Garden View
+938,Vienna,Austria,Studio,5,5,5792,1394000,1985,Available,4.5,0,29,Furnished,Garden View
+939,Toronto,Canada,House,1,1,2855,1959000,1975,Sold,2.5,1,8,Unfurnished,Sea View
+940,Zurich,Switzerland,Villa,1,1,1518,917000,2021,Sold,2.7,0,2,Unfurnished,Sea View
+941,Yokohama,Japan,Townhouse,4,4,1153,4144000,1991,Sold,2.9,1,20,Semi-Furnished,Garden View
+942,Warsaw,Poland,Condo,3,1,3760,930000,2010,Available,3.2,2,29,Semi-Furnished,Garden View
+943,Shenzhen,China,Townhouse,1,1,4663,3136000,2003,Sold,4.2,1,29,Unfurnished,Mountain View
+944,Madrid,Spain,Townhouse,4,4,576,158000,2010,Sold,2.7,0,39,Unfurnished,Garden View
+945,Nairobi,Kenya,Penthouse,2,2,788,3809000,2023,Available,4.2,1,33,Unfurnished,City View
+946,London,UK,Apartment,3,3,1226,2691000,1996,Under Contract,3.9,2,21,Furnished,City View
+947,Auckland,New Zealand,Apartment,6,2,4579,2547000,1984,Rented,2.8,2,40,Furnished,Sea View
+948,Mexico City,Mexico,Studio,6,1,6949,2822000,2006,Available,2.7,0,38,Furnished,No View
+949,Birmingham,UK,Condo,2,1,4230,3754000,1976,Available,2.6,0,19,Unfurnished,Mountain View
+950,Frankfurt,Germany,Condo,5,3,5369,1999000,2018,Sold,2.8,0,40,Furnished,Garden View
+951,Toulouse,France,Condo,2,1,4250,1334000,2005,Sold,4.9,1,23,Semi-Furnished,Sea View
+952,Seoul,South Korea,Townhouse,6,1,4150,3668000,2001,Available,3.2,0,36,Unfurnished,City View
+953,Nairobi,Kenya,Studio,1,1,699,4334000,1997,Available,4.3,1,0,Furnished,Sea View
+954,Zurich,Switzerland,Condo,3,3,4651,2328000,1999,Available,2.9,2,36,Unfurnished,Mountain View
+955,Helsinki,Finland,Villa,3,3,2831,344000,2000,Under Contract,3.7,1,38,Semi-Furnished,Garden View
+956,Cairo,Egypt,Studio,2,2,5173,1593000,2012,Sold,3.5,0,1,Semi-Furnished,Garden View
+957,Osaka,Japan,House,6,1,4441,2165000,2018,Sold,5.0,2,15,Furnished,Garden View
+958,Dublin,Ireland,Townhouse,4,1,857,1157000,2014,Available,4.4,1,23,Semi-Furnished,City View
+959,Hamburg,Germany,Penthouse,1,1,3443,4450000,1983,Sold,3.0,1,31,Unfurnished,Sea View
+960,Tokyo,Japan,Condo,6,2,3905,3647000,2008,Available,4.0,2,6,Furnished,City View
+961,Marseille,France,Apartment,3,2,5005,3896000,2009,Available,4.2,2,33,Unfurnished,Garden View
+962,Abu Dhabi,UAE,Duplex,5,3,3270,4053000,2014,Under Contract,4.5,1,27,Semi-Furnished,Mountain View
+963,Denver,USA,House,2,2,1176,2264000,1982,Available,3.9,0,14,Unfurnished,Sea View
+964,Guangzhou,China,Penthouse,1,1,2709,2424000,1979,Available,3.8,2,32,Unfurnished,Mountain View
+965,Manila,Philippines,Apartment,5,1,5124,4219000,2005,Rented,4.1,0,21,Unfurnished,Sea View
+966,Dubai,UAE,Penthouse,1,1,2023,3683000,2010,Available,4.4,0,15,Unfurnished,City View
+967,Istanbul,Turkey,Apartment,3,1,3759,3337000,2013,Rented,4.7,1,8,Unfurnished,City View
+968,Leeds,UK,Apartment,4,2,5677,1965000,1997,Available,4.6,0,1,Furnished,City View
+969,Dubai,UAE,Townhouse,6,6,6395,2504000,1976,Available,4.4,2,8,Unfurnished,Mountain View
+970,Lisbon,Portugal,Villa,1,1,1316,4422000,2014,Available,3.0,1,3,Furnished,Garden View
+971,Manchester,UK,Apartment,2,2,6473,4002000,2023,Sold,3.9,0,15,Furnished,City View
+972,Seattle,USA,Villa,4,2,2665,1441000,1977,Sold,4.7,1,8,Semi-Furnished,Mountain View
+973,Rome,Italy,House,6,1,975,4225000,1991,Available,4.3,1,14,Unfurnished,Sea View
+974,Shanghai,China,Studio,6,2,4665,1462000,1992,Sold,2.8,1,26,Semi-Furnished,No View
+975,Milan,Italy,Studio,1,1,1473,1068000,2008,Sold,3.0,1,9,Furnished,Garden View
+976,Budapest,Hungary,Duplex,6,4,1285,2265000,1976,Available,3.2,1,19,Furnished,City View
+977,Perth,Australia,Townhouse,4,1,3484,2020000,1999,Available,3.4,2,27,Semi-Furnished,City View
+978,Riyadh,Saudi Arabia,Studio,1,1,562,3405000,2013,Available,4.6,1,37,Furnished,City View
+979,Bangalore,India,Townhouse,4,1,6964,2508000,1981,Rented,4.8,1,34,Unfurnished,Mountain View
+980,Cairo,Egypt,Studio,2,2,4178,4467000,2022,Available,4.8,1,17,Furnished,Garden View
+981,Copenhagen,Denmark,Studio,3,3,3582,2785000,1977,Available,4.1,2,38,Furnished,City View
+982,Calgary,Canada,Penthouse,3,1,3985,117000,2004,Available,2.6,1,30,Semi-Furnished,No View
+983,Sharjah,UAE,Townhouse,1,1,2614,2499000,2014,Rented,3.6,1,17,Unfurnished,Mountain View
+984,Lyon,France,Condo,6,2,1553,2966000,2014,Available,4.1,0,32,Unfurnished,No View
+985,Singapore,Singapore,Apartment,5,2,848,4464000,2020,Rented,2.5,1,34,Semi-Furnished,City View
+986,Kuala Lumpur,Malaysia,Condo,3,1,984,2019000,2007,Sold,3.1,1,36,Unfurnished,Mountain View
+987,Denver,USA,Townhouse,3,1,552,2747000,1995,Available,4.9,2,23,Unfurnished,Sea View
+988,Manila,Philippines,Apartment,2,2,715,4189000,1993,Rented,2.6,2,13,Unfurnished,No View
+989,Helsinki,Finland,Penthouse,2,2,5123,2970000,1977,Available,4.4,2,5,Furnished,Garden View
+990,Istanbul,Turkey,Townhouse,5,1,4673,2748000,1978,Sold,3.8,1,17,Furnished,No View
+991,Vancouver,Canada,Condo,3,1,6895,4400000,2024,Available,3.3,0,15,Unfurnished,Mountain View
+992,Shanghai,China,House,3,3,4492,4119000,1979,Sold,4.0,1,26,Furnished,No View
+993,Lyon,France,Condo,4,2,5310,3590000,1991,Available,2.8,1,26,Semi-Furnished,Garden View
+994,Cairo,Egypt,Duplex,6,2,1823,109000,2004,Available,3.2,2,30,Semi-Furnished,City View
+995,Lyon,France,Apartment,4,1,6002,4455000,1985,Available,4.7,1,27,Unfurnished,Garden View
+996,Busan,South Korea,Condo,6,3,1325,4043000,1996,Under Contract,4.0,2,6,Semi-Furnished,City View
+997,Denver,USA,Penthouse,4,4,5517,3344000,2003,Available,4.4,2,8,Semi-Furnished,Garden View
+998,Brussels,Belgium,House,2,1,5212,1690000,2012,Sold,3.4,1,11,Semi-Furnished,No View
+999,Perth,Australia,House,2,2,4391,255000,1996,Sold,3.8,2,27,Unfurnished,Sea View
+1000,Guangzhou,China,Penthouse,2,1,693,3975000,2022,Sold,3.6,1,36,Semi-Furnished,Sea View

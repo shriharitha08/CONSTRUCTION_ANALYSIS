@@ -1,0 +1,239 @@
+{% extends 'realestate_app/base.html' %}
+{% block title %}Search – Smart Construction Analysis System{% endblock %}
+
+{% block content %}
+
+<style>
+
+/* ===== BACKGROUND ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f7fa;
+    color: #222;
+}
+
+/* ===== CENTER ===== */
+.page-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+}
+
+/* ===== BOX ===== */
+.box {
+    width: 85%;
+    max-width: 900px;
+    padding: 25px;
+    margin-bottom: 25px;
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+/* ===== TITLE ===== */
+.box-title {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #007bff;
+    font-weight: bold;
+}
+
+/* ===== GRID ===== */
+.filter-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+/* ===== FIELD ===== */
+.field label {
+    font-size: 13px;
+    color: #555;
+}
+
+/* ===== INPUT + SELECT ===== */
+.field input,
+.field select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background-color: white;
+    color: #222;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* Focus */
+.field input:focus,
+.field select:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0,123,255,0.2);
+}
+
+/* ===== BUTTONS ===== */
+.form-actions {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    padding: 8px 18px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* Buttons */
+.btn-primary {
+    background: #007bff;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #0056b3;
+}
+
+.btn-secondary {
+    background: #e9ecef;
+    color: #333;
+}
+
+.btn-secondary:hover {
+    background: #d6d8db;
+}
+
+.btn-outline {
+    border: 1px solid #007bff;
+    color: #007bff;
+    background: transparent;
+}
+
+.btn-outline:hover {
+    background: #007bff;
+    color: white;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* ===== ALERT ===== */
+.alert {
+    width: 85%;
+    max-width: 900px;
+    padding: 10px;
+    margin: 10px auto;
+    border-radius: 8px;
+    background: #ffe5e5;
+    border: 1px solid red;
+    color: red;
+}
+
+</style>
+
+<div class="page-center">
+
+{% if db_error %}
+<div class="alert">⚠ {{ db_error }}</div>
+{% endif %}
+
+{% if price_error %}
+<div class="alert">❌ {{ price_error }}</div>
+{% endif %}
+
+<!-- ===== FILTER BOX ===== -->
+<div class="box">
+    <div class="box-title">🔍 Search Filters</div>
+
+    <form action="{% url 'result' %}" method="GET">
+
+        <div class="filter-grid">
+
+            <div class="field">
+                <label>Location</label>
+                <select name="location">
+                    <option value="">All</option>
+                    {% for loc in options.locations %}
+                    <option value="{{ loc }}">{{ loc }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Country</label>
+                <select name="country">
+                    <option value="">All</option>
+                    {% for c in options.countries %}
+                    <option value="{{ c }}">{{ c }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Property Type</label>
+                <select name="property_type">
+                    <option value="">All</option>
+                    {% for pt in options.property_types %}
+                    <option value="{{ pt }}">{{ pt }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="field">
+                <label>View Type</label>
+                <select name="view_type">
+                    <option value="">All</option>
+                    {% for vt in options.view_types %}
+                    <option value="{{ vt }}">{{ vt }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Year Built</label>
+                <select name="year">
+                    <option value="">All</option>
+                    {% for yr in options.years %}
+                    <option value="{{ yr }}">{{ yr }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Min Price</label>
+                <input type="text" name="min_price" placeholder="100000">
+            </div>
+
+            <div class="field">
+                <label>Min Area</label>
+                <input type="number" name="area_min">
+            </div>
+
+            <div class="field">
+                <label>Max Area</label>
+                <input type="number" name="area_max">
+            </div>
+
+        </div>
+
+        <div class="form-actions">
+            <button class="btn btn-primary">Search</button>
+            <a href="{% url 'result' %}" class="btn btn-secondary">Show All</a>
+            <button type="reset" class="btn btn-outline">Clear</button>
+        </div>
+
+    </form>
+</div>
+
+</div>
+
+{% endblock %}

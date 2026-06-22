@@ -1,0 +1,284 @@
+{% extends 'realestate_app/base.html' %}
+{% block title %}Results – Smart Construction Analysis System{% endblock %}
+
+{% block content %}
+
+<style>
+
+/* ===== BACKGROUND ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f7fa;
+    color: #222;
+}
+
+/* ===== CENTER ===== */
+.page-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+
+/* ===== BOX ===== */
+.box {
+    width: 90%;
+    max-width: 1100px;
+    padding: 20px;
+    margin-bottom: 25px;
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+/* ===== TITLE ===== */
+.box-title {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #007bff;
+    font-weight: bold;
+}
+
+/* ===== SUMMARY ===== */
+.summary-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+}
+
+.summary-stat {
+    background: #f1f5f9;
+    padding: 10px 15px;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid #e0e0e0;
+}
+
+.snum {
+    display: block;
+    font-weight: bold;
+    color: #007bff;
+}
+
+.slbl {
+    font-size: 12px;
+    color: #666;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+    padding: 8px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #007bff;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #0056b3;
+}
+
+.btn-secondary {
+    background: #e9ecef;
+    color: #333;
+}
+
+.btn-secondary:hover {
+    background: #d6d8db;
+}
+
+/* ===== TABLE ===== */
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    background: white;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #e0e0e0;
+}
+
+th {
+    background: #007bff;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+/* ===== BADGES ===== */
+.badge {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+    color: white;
+}
+
+.badge-available {
+    background: #28a745;
+}
+
+.badge-sold {
+    background: #dc3545;
+}
+
+.badge-rented {
+    background: #007bff;
+}
+
+.badge-contract {
+    background: #ff9800;
+}
+
+/* ===== ALERT ===== */
+.alert {
+    width: 90%;
+    max-width: 900px;
+    padding: 10px;
+    margin: 10px auto;
+    border-radius: 8px;
+    background: #ffe5e5;
+    border: 1px solid red;
+    color: red;
+    text-align: center;
+}
+
+/* ===== NO RESULTS ===== */
+.no-results {
+    text-align: center;
+}
+
+.icon {
+    font-size: 40px;
+}
+
+</style>
+
+<div class="page-center">
+
+{% if db_error %}
+<div class="alert">⚠ {{ db_error }}</div>
+
+<div class="box" style="text-align:center">
+    <a href="{% url 'search' %}" class="btn btn-secondary">← Back to Search</a>
+</div>
+
+{% elif results %}
+
+<!-- ===== SUMMARY BOX ===== -->
+<div class="box">
+    <div class="box-title">📊 Results Summary</div>
+
+    <div class="summary-row">
+
+        <div class="summary-stat">
+            <span class="snum">{{ count }}</span>
+            <span class="slbl">Properties</span>
+        </div>
+
+        <div class="summary-stat">
+            <span class="snum">{{ filters.location|default:"All" }}</span>
+            <span class="slbl">Location</span>
+        </div>
+
+        <div class="summary-stat">
+            <span class="snum">{{ filters.property_type|default:"All" }}</span>
+            <span class="slbl">Type</span>
+        </div>
+
+        <div class="summary-stat">
+            <span class="snum">${{ filters.min_price|default:"0" }}</span>
+            <span class="slbl">Min Price</span>
+        </div>
+
+        <div style="display:flex;gap:10px;">
+            <a href="{% url 'search' %}" class="btn btn-secondary">← Search</a>
+            {% if has_data %}
+            <a href="{% url 'graphs' %}" class="btn btn-primary">📈 Graphs</a>
+            {% endif %}
+        </div>
+
+    </div>
+</div>
+
+<!-- ===== TABLE BOX ===== -->
+<div class="box">
+    <div class="box-title">🏘️ Property Listings ({{ count }})</div>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th><th>Location</th><th>Country</th><th>Type</th>
+                    <th>Beds</th><th>Baths</th><th>Area</th><th>Price</th>
+                    <th>Year</th><th>Rating</th><th>Garage</th><th>Floor</th>
+                    <th>Furnishing</th><th>View</th><th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for row in results %}
+                <tr>
+                    <td>{{ forloop.counter }}</td>
+                    <td>{{ row.location|default:"—" }}</td>
+                    <td>{{ row.country|default:"—" }}</td>
+                    <td>{{ row.property_type|default:"—" }}</td>
+                    <td>{{ row.bedrooms|default:"—" }}</td>
+                    <td>{{ row.bathrooms|default:"—" }}</td>
+                    <td>{{ row.area_sqft|default:"—" }}</td>
+                    <td style="color:#007bff;font-weight:bold;">
+                        {% if row.price_usd %}${{ row.price_usd|floatformat:0 }}{% else %}—{% endif %}
+                    </td>
+                    <td>{{ row.year_built|default:"—" }}</td>
+                    <td>{% if row.rating %}★{{ row.rating }}{% else %}—{% endif %}</td>
+                    <td>{{ row.garage_spaces|default:"0" }}</td>
+                    <td>{{ row.floor_number|default:"—" }}</td>
+                    <td>{{ row.furnishing|default:"—" }}</td>
+                    <td>{{ row.view_type|default:"—" }}</td>
+                    <td>
+                        {% if row.status %}
+                        <span class="badge 
+                            {% if row.status == 'Available' %}badge-available
+                            {% elif row.status == 'Sold' %}badge-sold
+                            {% elif row.status == 'Rented' %}badge-rented
+                            {% else %}badge-contract{% endif %}">
+                            {{ row.status }}
+                        </span>
+                        {% else %}—{% endif %}
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+
+{% else %}
+
+<div class="alert">🔍 No properties found</div>
+
+<div class="box no-results">
+    <div class="icon">🏚️</div>
+    <p>No matching results</p>
+    <a href="{% url 'search' %}" class="btn btn-primary">← Back to Search</a>
+</div>
+
+{% endif %}
+
+</div>
+
+{% endblock %}
